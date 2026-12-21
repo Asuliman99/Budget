@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>My Budget — 2027</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="My Budget" />
+  <meta name="theme-color" content="#34d399" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%2334d399'/%3E%3Cpath d='M92 50H42a10 10 0 0 0-10 10v28a10 10 0 0 0 10 10h50a10 10 0 0 0 10-10V60a10 10 0 0 0-10-10Z' fill='none' stroke='%23fff' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M90 50V40a8 8 0 0 0-9.6-7.8L38 40.5A8 8 0 0 0 32 48.3V60' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='80' cy='74' r='5' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <style>
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.inset-y-0{top:0;bottom:0}.-left-1{left:-.25rem}.-top-1{top:-.25rem}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.right-0{right:0}.top-0{top:0}.z-30{z-index:30}.z-50{z-index:50}.-mx-4{margin-left:-1rem;margin-right:-1rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mr-8{margin-right:2rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-3{height:.75rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-full{height:100%}.max-h-48{max-height:12rem}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-10{width:2.5rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-20{width:5rem}.w-28{width:7rem}.w-3{width:.75rem}.w-32{width:8rem}.w-4{width:1rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-full{width:100%}.min-w-0{min-width:0}.min-w-\[140px\]{min-width:140px}.min-w-\[600px\]{min-width:600px}.min-w-\[68px\]{min-width:68px}.min-w-\[82px\]{min-width:82px}.max-w-6xl{max-width:72rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.flex-shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.rotate-180{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-180{--tw-rotate:180deg}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-5{gap:1.25rem}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.rounded-l-full{border-top-left-radius:9999px;border-bottom-left-radius:9999px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254/var(--tw-border-opacity,1))}.border-indigo-600{--tw-border-opacity:1;border-color:rgb(79 70 229/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-rose-700{--tw-border-opacity:1;border-color:rgb(190 18 60/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228/var(--tw-border-opacity,1))}.border-teal-300{--tw-border-opacity:1;border-color:rgb(94 234 212/var(--tw-border-opacity,1))}.border-teal-400{--tw-border-opacity:1;border-color:rgb(45 212 191/var(--tw-border-opacity,1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110/var(--tw-border-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6/var(--tw-bg-opacity,1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255/var(--tw-bg-opacity,1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-rose-50\/40{background-color:rgba(255,241,242,.4)}.bg-rose-50\/70{background-color:rgba(255,241,242,.7)}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/40{background-color:rgba(15,23,42,.4)}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250/var(--tw-bg-opacity,1))}.bg-teal-50\/25{background-color:rgba(240,253,250,.25)}.bg-teal-50\/40{background-color:rgba(240,253,250,.4)}.bg-teal-50\/50{background-color:rgba(240,253,250,.5)}.bg-teal-50\/70{background-color:rgba(240,253,250,.7)}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166/var(--tw-bg-opacity,1))}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/20{background-color:hsla(0,0%,100%,.2)}.bg-white\/90{background-color:hsla(0,0%,100%,.9)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgba(52,211,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-rose-600{--tw-gradient-from:#e11d48 var(--tw-gradient-from-position);--tw-gradient-to:rgba(225,29,72,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-teal-600{--tw-gradient-from:#0d9488 var(--tw-gradient-from-position);--tw-gradient-to:rgba(13,148,136,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-emerald-700{--tw-gradient-to:#047857 var(--tw-gradient-to-position)}.to-red-700{--tw-gradient-to:#b91c1c var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1{padding-bottom:.25rem}.pb-14{padding-bottom:3.5rem}.pb-3{padding-bottom:.75rem}.pb-4{padding-bottom:1rem}.pl-1{padding-left:.25rem}.pt-2{padding-top:.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-800\/80{color:rgba(146,64,14,.8)}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252/var(--tw-text-opacity,1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-teal-600{--tw-text-opacity:1;color:rgb(13 148 136/var(--tw-text-opacity,1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110/var(--tw-text-opacity,1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/80{color:hsla(0,0%,100%,.8)}.text-white\/85{color:hsla(0,0%,100%,.85)}.line-through{text-decoration-line:line-through}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-white{--tw-ring-opacity:1;--tw-ring-color:rgb(255 255 255/var(--tw-ring-opacity,1))}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.first\:border-t-0:first-child{border-top-width:0}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255/var(--tw-bg-opacity,1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202/var(--tw-bg-opacity,1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.hover\:bg-rose-50\/70:hover{background-color:rgba(255,241,242,.7)}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-slate-50\/70:hover{background-color:rgba(248,250,252,.7)}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.hover\:bg-teal-100:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241/var(--tw-bg-opacity,1))}.hover\:bg-teal-50:hover{--tw-bg-opacity:1;background-color:rgb(240 253 250/var(--tw-bg-opacity,1))}.hover\:bg-teal-50\/70:hover{background-color:rgba(240,253,250,.7)}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.hover\:text-amber-900:hover{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-teal-400:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(45 212 191/var(--tw-ring-opacity,1))}.focus\:ring-teal-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 184 166/var(--tw-ring-opacity,1))}@media (min-width:640px){.sm\:-mx-5{margin-left:-1.25rem;margin-right:-1.25rem}.sm\:mr-0{margin-right:0}.sm\:w-24{width:6rem}.sm\:w-64{width:16rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:justify-end{justify-content:flex-end}.sm\:gap-2{gap:.5rem}.sm\:gap-4{gap:1rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-left{text-align:left}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:1024px){.lg\:sticky{position:sticky}.lg\:top-20{top:5rem}.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      opacity: 0.4;
+    }
+
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .custom-check {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      border: 2px solid #cbd5e1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+      cursor: pointer;
+      background: #fff;
+      flex-shrink: 0;
+    }
+    .custom-check.checked {
+      background: #10b981;
+      border-color: #10b981;
+      color: #fff;
+    }
+    .custom-check:hover:not(.checked) {
+      border-color: #10b981;
+      background: #ecfdf5;
+    }
+    /* iPhone: avoid auto-zoom on focus, respect home indicator */
+    @supports (-webkit-touch-callout: none) {
+      input, select, textarea { font-size: 16px !important; }
+    }
+    body { padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
+    header { padding-top: env(safe-area-inset-top); }
+    #toast { bottom: calc(1.25rem + env(safe-area-inset-bottom)); }
+  </style>
+</head>
+<body class="min-h-screen pb-14">
+
+  <!-- Top Header -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-emerald-400 text-white flex items-center justify-center shadow-sm shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a2.25 2.25 0 00-2.25-2.25H15a3 3 0 11-6 0H5.25A2.25 2.25 0 003 12m18 0v6a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 18v-6m18 0V9M3 12V9m18 0a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 9m18 0V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v3"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <h1 id="appTitleHeading" class="text-base sm:text-lg font-bold text-slate-900 truncate">My Budget</h1>
+          <input id="appTitleInput" type="text" class="hidden text-sm sm:text-base font-bold text-slate-900 bg-slate-50 border border-teal-400 rounded-lg px-2 py-0.5 w-48 sm:w-64 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+          <p class="text-xs text-slate-500 flex items-center gap-1.5">
+            <span id="saveIndicator" class="inline-flex items-center gap-1 text-emerald-600 font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              محفوظ تلقائياً على جهازك
+            </span>
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+        <button id="toggleYearViewBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+          </svg>
+          <span id="toggleYearViewLabel">ملخص السنة 2027</span>
+        </button>
+        <button id="toggleEditModeBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z"/>
+          </svg>
+          <span id="toggleEditModeLabel">الإعدادات والحدود</span>
+        </button>
+        <button id="copySummaryBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-xl bg-slate-900 text-white hover:bg-slate-800 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+          </svg>
+          نسخ الملخص
+        </button>
+        <button id="backupBtn" type="button" class="relative inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-xl border border-teal-200 bg-teal-50 text-teal-800 hover:bg-teal-100 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/>
+          </svg>
+          نسخة احتياطية
+          <span id="backupDot" class="hidden absolute -top-1 -left-1 w-2.5 h-2.5 rounded-full bg-rose-500 ring-2 ring-white"></span>
+        </button>
+        <button id="resetBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+          </svg>
+          استعادة
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-4 space-y-5">
+
+    <!-- 12-Month Selector Strip -->
+    <section class="bg-white border border-slate-200 rounded-2xl p-3 sm:p-4 shadow-sm">
+      <div class="flex items-center justify-between gap-2 mb-2.5">
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-bold text-slate-900">أشهر السنة القادمة (2027)</span>
+          <span id="selectedMonthBadge" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700">يناير 2027</span>
+        </div>
+        <span class="text-[11px] text-slate-400">سجّل مصاريفك اليومية داخل أي بند بزر <strong>+ صرف</strong></span>
+      </div>
+      <div id="monthStrip" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+    </section>
+
+    <!-- Single Month Tracker View -->
+    <div id="monthView" class="space-y-5">
+
+      <!-- Income & Quick Hint Bar -->
+      <section class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-sm sm:text-base font-bold text-slate-900 flex flex-wrap items-center gap-2">الدخل الشهري الصافي — <span id="incomeMonthTitle">يناير 2027</span><span id="incomeOverrideBadge" class="hidden text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">مخصّص لهذا الشهر</span></h2>
+          <p class="text-xs text-slate-500 mt-0.5">للبنود الثابتة اضغط <strong>✓</strong>، وللبنود اليومية (القهوة، المقاضي، المطاعم...) اضغط <strong>+ صرف</strong> لإضافة كل دفعة أولاً بأول</p>
+        </div>
+        <div class="flex flex-col items-stretch sm:items-end gap-1 shrink-0">
+          <div class="flex items-center justify-between sm:justify-end gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2">
+            <input id="incomeInput" type="number" min="0" max="200000" step="100" inputmode="numeric"
+              class="w-32 text-center font-extrabold text-slate-900 bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-base tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-500" />
+            <span class="text-xs font-bold text-slate-500">ر.س</span>
+          </div>
+          <span id="incomeLockHint" class="text-[10px] text-slate-400 text-center sm:text-left">لتعديل الدخل افتح «الإعدادات والحدود»</span>
+        </div>
+      </section>
+
+      <!-- Alerts -->
+      <div id="alertsBanner" class="hidden"></div>
+
+      <!-- KPI Cards -->
+      <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div id="surplusCard" class="rounded-2xl p-4 sm:p-5 border transition shadow-sm bg-gradient-to-br from-emerald-400 to-teal-500 text-white border-emerald-500">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="text-xs font-medium text-white/85">الفائض (المتوقع / الفعلي)</span>
+            <span id="kpiSurplusPct" class="text-xs font-bold px-2 py-0.5 rounded-full bg-white/20 tabular-nums">16.8%</span>
+          </div>
+          <div id="kpiSurplus" class="text-xl sm:text-2xl font-extrabold tabular-nums">3,700 ر.س</div>
+          <p id="kpiSurplusHint" class="text-[11px] text-white/80 mt-1">بعد خصم المصروفات</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="text-xs font-medium text-slate-500">المصروف الفعلي المسجّل</span>
+            <span id="kpiVarianceBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">—</span>
+          </div>
+          <div id="kpiActualTotal" class="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">0 ر.س</div>
+          <p id="kpiPlannedTotal" class="text-[11px] text-slate-400 mt-1 tabular-nums">المخصص الشهري: 18,300 ر.س</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="text-xs font-medium text-slate-500">المتبقي من المخصص المسجّل</span>
+            <span id="kpiDiffType" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">—</span>
+          </div>
+          <div id="kpiVarianceAmount" class="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">0 ر.س</div>
+          <p id="kpiVarianceHint" class="text-[11px] text-slate-400 mt-1">ابدأ بإضافة أول مصروف</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="text-xs font-medium text-slate-500">إنجاز الشهر (✓)</span>
+            <span id="kpiProgressPct" class="text-xs font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 tabular-nums">0%</span>
+          </div>
+          <div id="kpiProgressCount" class="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">0 / 9</div>
+          <div class="mt-2 h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
+            <div id="kpiProgressBar" class="h-full bg-emerald-400 rounded-full transition-all duration-300" style="width:0%"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Grid: Sections Checklist + Chart -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+        <!-- Sections & Items (8 cols) -->
+        <div id="sectionsContainer" class="lg:col-span-8 space-y-4"></div>
+
+        <!-- Visual Breakdown & Summary (4 cols) -->
+        <aside class="lg:col-span-4 space-y-4 lg:sticky lg:top-20">
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-sm font-bold text-slate-900">المخصص مقابل الفعلي</h2>
+              <span id="chartModeTag" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">يناير</span>
+            </div>
+            <div class="flex items-center gap-3 text-[10px] text-slate-500 mb-3">
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-slate-200"></span>المخصص</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-400"></span>الفعلي</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-rose-500"></span>تجاوز</span>
+            </div>
+            <div id="breakdownChart" class="space-y-2.5"></div>
+            <div id="sectionSummaryList" class="mt-4 space-y-2.5 pt-4 border-t border-slate-100"></div>
+          </div>
+
+          <div class="bg-slate-900 text-white rounded-2xl p-5 shadow-sm">
+            <h3 class="text-sm font-bold mb-1.5">حسبة مخصص الجامعة السنوي</h3>
+            <p class="text-xs text-slate-300 mb-3">الهدف السنوي لرسوم الجامعة: <strong class="text-white">33,000 ر.س</strong></p>
+            <div class="flex items-center justify-between text-xs bg-white/10 rounded-lg px-3 py-2 mb-2">
+              <span class="text-slate-200">المجمع سنوياً (× 12)</span>
+              <span id="uniAnnualBox" class="font-bold text-indigo-300 tabular-nums">33,600 ر.س</span>
+            </div>
+            <div class="flex items-center justify-between text-xs bg-white/10 rounded-lg px-3 py-2">
+              <span class="text-slate-200">الاحتياطي / الفرق</span>
+              <span id="uniReserveBox" class="font-bold text-emerald-300 tabular-nums">+600 ر.س</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Full Year 2027 Summary View -->
+    <div id="yearView" class="hidden space-y-5">
+      <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <span class="text-xs font-medium text-slate-500 block mb-1">الدخل السنوي (2027)</span>
+          <div id="yrIncome" class="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">264,000 ر.س</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <span class="text-xs font-medium text-slate-500 block mb-1">المخصص السنوي (12 شهراً)</span>
+          <div id="yrPlanned" class="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">219,600 ر.س</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <span class="text-xs font-medium text-slate-500 block mb-1">إجمالي الفعلي المسجّل</span>
+          <div id="yrActual" class="text-xl sm:text-2xl font-extrabold text-teal-700 tabular-nums">0 ر.س</div>
+        </div>
+        <div class="bg-gradient-to-br from-teal-600 to-emerald-700 text-white rounded-2xl p-4 sm:p-5 border border-teal-700 shadow-sm">
+          <span class="text-xs font-medium text-white/85 block mb-1">صافي الفرق المسجّل</span>
+          <div id="yrVariance" class="text-xl sm:text-2xl font-extrabold tabular-nums">0 ر.س</div>
+          <span id="yrVarianceNote" class="text-[11px] text-white/80">للأشهر التي تم تسجيلها</span>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-teal-200 shadow-sm">
+          <span class="text-xs font-medium text-slate-500 block mb-1">مجموع المدّخر المؤكَّد (✓ تحويل الفائض)</span>
+          <div id="yrSaved" class="text-xl sm:text-2xl font-extrabold text-teal-700 tabular-nums">0 ر.س</div>
+          <span id="yrSavedNote" class="text-[11px] text-slate-400">0 من 12 شهراً</span>
+        </div>
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <span class="text-xs font-medium text-slate-500 block mb-1">الفائض المتوقع للسنة</span>
+          <div id="yrSurplusProj" class="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">0 ر.س</div>
+          <span class="text-[11px] text-slate-400">مجموع فائض الأشهر الـ12 (البنود غير المكتملة محسوبة بمخصصها كاملاً)</span>
+        </div>
+      </section>
+
+      <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm overflow-x-auto">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h2 class="text-sm font-bold text-slate-900">جدول متابعة أشهر 2027 بالكامل</h2>
+          <span class="text-xs text-slate-500">اضغط على أي شهر لفتحه وتسجيل مصاريفه</span>
+        </div>
+        <table class="w-full text-xs sm:text-sm min-w-[600px]">
+          <thead>
+            <tr class="border-b border-slate-200 text-slate-500 text-right">
+              <th class="pb-3 font-semibold">الشهر</th>
+              <th class="pb-3 font-semibold text-center">الإنجاز (✓)</th>
+              <th class="pb-3 font-semibold text-center">المخصص</th>
+              <th class="pb-3 font-semibold text-center">الفعلي المسجّل</th>
+              <th class="pb-3 font-semibold text-center">الفرق (وفر / زيادة)</th>
+              <th class="pb-3 font-semibold text-center">الحالة</th>
+            </tr>
+          </thead>
+          <tbody id="yearTableBody" class="divide-y divide-slate-100 tabular-nums"></tbody>
+        </table>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Reset Confirmation Modal -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-sm w-full p-5">
+      <h3 class="text-base font-bold text-slate-900 mb-2">استعادة القيم الافتراضية؟</h3>
+      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
+        سيتم إعادة ضبط الدخل (22,000 ر.س) وجميع الأقسام والبنود ومسح جميع المصروفات اليومية وعلامات الصح المسجلة لجميع أشهر 2027.
+      </p>
+      <div class="flex items-center justify-end gap-2">
+        <button id="cancelResetBtn" type="button" class="px-3.5 py-2 text-xs sm:text-sm font-medium rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">إلغاء</button>
+        <button id="confirmResetBtn" type="button" class="px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-rose-600 text-white hover:bg-rose-700 cursor-pointer">نعم، استعادة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Generic Confirm Modal -->
+  <div id="confirmModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-sm w-full p-5">
+      <h3 id="confirmTitle" class="text-base font-bold text-slate-900 mb-2"></h3>
+      <p id="confirmBody" class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5"></p>
+      <div class="flex items-center justify-end gap-2">
+        <button id="confirmCancelBtn" type="button" class="px-3.5 py-2 text-xs sm:text-sm font-medium rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">إلغاء</button>
+        <button id="confirmOkBtn" type="button" class="px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-rose-600 text-white hover:bg-rose-700 cursor-pointer">تأكيد</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backup Modal -->
+  <div id="backupModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-sm w-full p-5">
+      <h3 class="text-base font-bold text-slate-900 mb-1">النسخة الاحتياطية</h3>
+      <p class="text-xs text-slate-600 leading-relaxed mb-1">بياناتك محفوظة داخل المتصفح فقط. لو مُسحت بيانات المتصفح أو غيّرت جهازك تضيع، فاحفظ نسخة في ملفاتك أو iCloud بشكل دوري.</p>
+      <p id="lastBackupText" class="text-[11px] font-semibold text-slate-500 mb-4">آخر نسخة: لم تُحفظ بعد</p>
+      <div class="space-y-2">
+        <button id="exportBtn" type="button" class="w-full px-3.5 py-2.5 text-sm font-bold rounded-xl bg-teal-600 text-white hover:bg-teal-700 cursor-pointer">تصدير نسخة (ملف JSON)</button>
+        <button id="importBtn" type="button" class="w-full px-3.5 py-2.5 text-sm font-bold rounded-xl border border-slate-300 text-slate-800 hover:bg-slate-50 cursor-pointer">استيراد من ملف</button>
+        <button id="closeBackupBtn" type="button" class="w-full px-3.5 py-2 text-xs font-medium rounded-xl text-slate-500 hover:bg-slate-50 cursor-pointer">إغلاق</button>
+      </div>
+      <input id="importFile" type="file" accept="application/json,.json" class="hidden" />
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg"></div>
+
+  <script>
+    const STORAGE_KEY = 'monthly_budget_2027_v6';
+    const TUITION_ANNUAL_TARGET = 33000;
+    const YEAR = 2027;
+    const MONTHS = [
+      'يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو',
+      'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'
+    ];
+
+    function makeEmptyMonthLogs() {
+      const logs = {};
+      for (let i = 0; i < 12; i++) {
+        logs[i] = { checks: {}, entries: {}, surplusSaved: false, plannedOverrides: {}, incomeOverride: null };
+      }
+      return logs;
+    }
+
+    function getDefaultState() {
+      return {
+        appTitle: 'My Budget',
+        selectedMonth: 0,
+        viewMode: 'month',
+        sectionTitles: {
+          university: 'القسم الأول: جامعة أخواني',
+          family: 'القسم الثاني: التزامات أهلي',
+          home: 'القسم الثالث: مصاريف بيتي',
+          surplus: 'القسم الرابع: الفائض الشهري'
+        },
+        income: 22000,
+        openSections: {
+          university: true,
+          family: true,
+          home: true,
+          surplus: true
+        },
+        university: [
+          { key: 'tuition_monthly', label: 'مخصص الرسوم السنوية (33,000 ÷ 12 + احتياطي 50)', value: 2800 }
+        ],
+        family: [
+          { key: 'family_total', label: 'التزامات أهلي', value: 4500 }
+        ],
+        home: [
+          { key: 'rent', label: 'الإيجار أو السكن', value: 4800 },
+          { key: 'utilities', label: 'الكهرباء والماء والاتصالات', value: 400 },
+          { key: 'groceries', label: 'المقاضي والاحتياجات المنزلية', value: 3000 },
+          { key: 'transport', label: 'السيارة والوقود والمواصلات', value: 300 },
+          { key: 'dining', label: 'المطاعم والطلبات', value: 1000 },
+          { key: 'coffee_matcha', label: 'القهوة والماتشا', value: 500 },
+          { key: 'personal', label: 'الترفيه والمشتريات الشخصية', value: 1000 }
+        ],
+        monthLogs: makeEmptyMonthLogs()
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return getDefaultState();
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed.income !== 'number' || !Array.isArray(parsed.family)) {
+          return getDefaultState();
+        }
+        const def = getDefaultState();
+        const mergedLogs = makeEmptyMonthLogs();
+        if (parsed.monthLogs) {
+          for (let i = 0; i < 12; i++) {
+            const src = parsed.monthLogs[i] || {};
+            mergedLogs[i] = {
+              checks: src.checks || {},
+              entries: src.entries || {},
+              surplusSaved: !!src.surplusSaved,
+              plannedOverrides: src.plannedOverrides || {},
+              incomeOverride: (src.incomeOverride !== undefined && src.incomeOverride !== null) ? Number(src.incomeOverride) : null
+            };
+          }
+        }
+        return {
+          ...def,
+          ...parsed,
+          sectionTitles: { ...def.sectionTitles, ...(parsed.sectionTitles || {}) },
+          openSections: { ...def.openSections, ...(parsed.openSections || {}) },
+          monthLogs: mergedLogs
+        };
+      } catch (e) {
+        return getDefaultState();
+      }
+    }
+
+    let state = loadState();
+    let editMode = false;
+    let editScope = 'month'; // 'month' | 'global'
+    let openLedgerKey = null; // Currently expanded "+ صرف" drawer item key
+    let toastTimer = null;
+    let confirmHandler = null;
+
+    function askConfirm({ title, body, okText = 'تأكيد', danger = true, onOk }) {
+      document.getElementById('confirmTitle').textContent = title;
+      document.getElementById('confirmBody').textContent = body;
+      const ok = document.getElementById('confirmOkBtn');
+      ok.textContent = okText;
+      ok.className = `px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-xl text-white cursor-pointer ${danger ? 'bg-rose-600 hover:bg-rose-700' : 'bg-teal-600 hover:bg-teal-700'}`;
+      confirmHandler = onOk;
+      document.getElementById('confirmModal').classList.remove('hidden');
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        const el = document.getElementById('saveIndicator');
+        if (el) {
+          el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>تم الحفظ تلقائياً';
+        }
+      } catch (e) {
+        const el = document.getElementById('saveIndicator');
+        if (el) {
+          el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>وضع مؤقت بدون حفظ';
+        }
+      }
+    }
+
+    function escapeAttr(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function fmt(num) {
+      return (Number(num) || 0).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    }
+
+    function fmtSAR(num) {
+      return `${fmt(num)} ر.س`;
+    }
+
+    function pct(part, total) {
+      if (!total || total <= 0) return '0.0%';
+      return `${((part / total) * 100).toFixed(1)}%`;
+    }
+
+    function pad2(n) { return String(n).padStart(2, '0'); }
+
+    function daysInMonth(mIdx) { return new Date(YEAR, mIdx + 1, 0).getDate(); }
+
+    // Default date for a new entry: today if we're inside that month, otherwise the 1st of the month
+    function defaultEntryDate(mIdx) {
+      const now = new Date();
+      if (now.getFullYear() === YEAR && now.getMonth() === mIdx) {
+        return `${YEAR}-${pad2(mIdx + 1)}-${pad2(now.getDate())}`;
+      }
+      return `${YEAR}-${pad2(mIdx + 1)}-01`;
+    }
+
+    function formatEntryDate(d) {
+      const s = String(d || '');
+      const m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+      return m ? `${m[3]}/${m[2]}` : s;
+    }
+
+    function entrySortKey(e) {
+      const s = String(e.date || '');
+      if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+      const m = s.match(/^(\d{2})\/(\d{2})$/);
+      return m ? `${YEAR}-${m[2]}-${m[1]}` : '';
+    }
+
+    // Fraction of the month elapsed, only when the selected month is the real current month
+    function monthElapsedFraction(mIdx) {
+      const now = new Date();
+      if (now.getFullYear() !== YEAR || now.getMonth() !== mIdx) return null;
+      return now.getDate() / daysInMonth(mIdx);
+    }
+
+    function itemPace(mIdx, item) {
+      const log = getMonthLog(mIdx);
+      const planned = getItemPlanned(mIdx, item);
+      const entries = getItemEntries(mIdx, item.key);
+      const spent = entries.reduce((s, e) => s + (Number(e.amount) || 0), 0);
+      const frac = monthElapsedFraction(mIdx);
+      const isChecked = !!log.checks[item.key];
+      const over = entries.length > 0 && spent > planned;
+      const ratio = planned > 0 ? spent / planned : 0;
+      const fast = !over && !isChecked && frac !== null && planned > 0 && ratio >= 0.5 && ratio > frac + 0.15;
+      return { planned, spent, over, fast, ratio, frac };
+    }
+
+    function hasAnyData() {
+      for (let i = 0; i < 12; i++) {
+        const log = state.monthLogs[i];
+        if (log && (Object.keys(log.entries || {}).length || Object.keys(log.checks || {}).some(k => log.checks[k]))) return true;
+      }
+      return false;
+    }
+
+    function getMonthLog(mIdx) {
+      if (!state.monthLogs[mIdx]) {
+        state.monthLogs[mIdx] = { checks: {}, entries: {}, surplusSaved: false, plannedOverrides: {}, incomeOverride: null };
+      }
+      if (!state.monthLogs[mIdx].entries) {
+        state.monthLogs[mIdx].entries = {};
+      }
+      if (!state.monthLogs[mIdx].plannedOverrides) {
+        state.monthLogs[mIdx].plannedOverrides = {};
+      }
+      return state.monthLogs[mIdx];
+    }
+
+    function getMonthIncome(mIdx) {
+      const log = getMonthLog(mIdx);
+      if (log.incomeOverride !== null && log.incomeOverride !== undefined && !isNaN(Number(log.incomeOverride))) {
+        return Number(log.incomeOverride);
+      }
+      return Number(state.income) || 0;
+    }
+
+    function getItemPlanned(mIdx, item) {
+      const log = getMonthLog(mIdx);
+      if (log.plannedOverrides && Object.prototype.hasOwnProperty.call(log.plannedOverrides, item.key)) {
+        return Number(log.plannedOverrides[item.key]) || 0;
+      }
+      return Number(item.value) || 0;
+    }
+
+    function isItemOverridden(mIdx, key) {
+      const log = getMonthLog(mIdx);
+      return !!(log.plannedOverrides && Object.prototype.hasOwnProperty.call(log.plannedOverrides, key));
+    }
+
+    function countMonthOverrides(mIdx) {
+      const log = getMonthLog(mIdx);
+      let c = Object.keys(log.plannedOverrides || {}).length;
+      if (log.incomeOverride !== null && log.incomeOverride !== undefined) c++;
+      return c;
+    }
+
+    function getItemEntries(mIdx, key) {
+      const log = getMonthLog(mIdx);
+      return Array.isArray(log.entries[key]) ? log.entries[key] : [];
+    }
+
+    function getItemSpent(mIdx, key) {
+      const entries = getItemEntries(mIdx, key);
+      if (entries.length === 0) return 0;
+      return entries.reduce((sum, e) => sum + (Number(e.amount) || 0), 0);
+    }
+
+    function computeMonthMetrics(mIdx) {
+      const log = getMonthLog(mIdx);
+      const sections = ['university', 'family', 'home'];
+      const bySec = {};
+      let plannedTotal = 0;
+      let actualEnteredTotal = 0;
+      let effectiveTotal = 0;
+      let checkedCount = 0;
+      let itemCount = 0;
+      let enteredItemsCount = 0;
+      let varianceComparedToPlanned = 0;
+
+      sections.forEach(secKey => {
+        const items = state[secKey];
+        let sPlanned = 0;
+        let sActual = 0;
+        let sEffective = 0;
+        let sChecked = 0;
+        let sEntered = 0;
+        let sVariance = 0;
+
+        items.forEach(item => {
+          itemCount++;
+          const pVal = getItemPlanned(mIdx, item);
+          const isChecked = !!log.checks[item.key];
+          const entries = getItemEntries(mIdx, item.key);
+          const hasEntries = entries.length > 0;
+          const spent = hasEntries ? entries.reduce((acc, e) => acc + (Number(e.amount) || 0), 0) : 0;
+
+          sPlanned += pVal;
+          if (isChecked) sChecked++;
+          if (hasEntries) {
+            sActual += spent;
+            // Conservative: an unfinished item still reserves its full allocation
+            sEffective += isChecked ? spent : Math.max(pVal, spent);
+            sEntered++;
+            sVariance += (pVal - spent);
+          } else {
+            sEffective += pVal;
+          }
+        });
+
+        bySec[secKey] = {
+          planned: sPlanned,
+          actual: sActual,
+          effective: sEffective,
+          checked: sChecked,
+          count: items.length,
+          entered: sEntered,
+          variance: sVariance
+        };
+
+        plannedTotal += sPlanned;
+        actualEnteredTotal += sActual;
+        effectiveTotal += sEffective;
+        checkedCount += sChecked;
+        enteredItemsCount += sEntered;
+        varianceComparedToPlanned += sVariance;
+      });
+
+      const monthIncome = getMonthIncome(mIdx);
+      const surplusEffective = monthIncome - effectiveTotal;
+      return {
+        monthIncome,
+        bySec,
+        plannedTotal,
+        actualEnteredTotal,
+        effectiveTotal,
+        surplusEffective,
+        checkedCount,
+        itemCount,
+        enteredItemsCount,
+        varianceComparedToPlanned
+      };
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+    }
+
+    function syncHeader() {
+      const heading = document.getElementById('appTitleHeading');
+      const input = document.getElementById('appTitleInput');
+      const editBtn = document.getElementById('toggleEditModeBtn');
+      const editLbl = document.getElementById('toggleEditModeLabel');
+      const yrBtn = document.getElementById('toggleYearViewBtn');
+      const yrLbl = document.getElementById('toggleYearViewLabel');
+
+      const currentTitle = state.appTitle || 'My Budget';
+      document.title = `${currentTitle} — 2027`;
+      heading.textContent = currentTitle;
+      input.value = currentTitle;
+
+      if (editMode) {
+        heading.classList.add('hidden');
+        input.classList.remove('hidden');
+        editBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-bold rounded-xl border border-emerald-500 bg-emerald-500 text-white hover:bg-emerald-600 transition cursor-pointer';
+        editLbl.textContent = 'إنهاء التعديل';
+      } else {
+        input.classList.add('hidden');
+        heading.classList.remove('hidden');
+        editBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition cursor-pointer';
+        editLbl.textContent = 'الإعدادات والحدود';
+      }
+
+      const monthView = document.getElementById('monthView');
+      const yearView = document.getElementById('yearView');
+      if (state.viewMode === 'year') {
+        monthView.classList.add('hidden');
+        yearView.classList.remove('hidden');
+        yrBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-bold rounded-xl border border-indigo-600 bg-indigo-600 text-white hover:bg-indigo-700 transition cursor-pointer';
+        yrLbl.textContent = 'العودة للشهر';
+      } else {
+        yearView.classList.add('hidden');
+        monthView.classList.remove('hidden');
+        yrBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition cursor-pointer';
+        yrLbl.textContent = 'ملخص السنة 2027';
+      }
+    }
+
+    function renderMonthStrip() {
+      const strip = document.getElementById('monthStrip');
+      const activeName = `${MONTHS[state.selectedMonth]} ${YEAR}`;
+      document.getElementById('selectedMonthBadge').textContent = activeName;
+      document.getElementById('incomeMonthTitle').textContent = activeName;
+      document.getElementById('chartModeTag').textContent = MONTHS[state.selectedMonth];
+
+      strip.innerHTML = MONTHS.map((name, i) => {
+        const m = computeMonthMetrics(i);
+        const isActive = i === state.selectedMonth && state.viewMode === 'month';
+        const isDone = m.itemCount > 0 && m.checkedCount === m.itemCount;
+        const hasOverspend = m.enteredItemsCount > 0 && m.varianceComparedToPlanned < 0;
+
+        let dotClass = 'bg-slate-300';
+        if (isDone) dotClass = 'bg-emerald-500';
+        else if (hasOverspend) dotClass = 'bg-rose-500';
+        else if (m.checkedCount > 0 || m.enteredItemsCount > 0) dotClass = 'bg-amber-400';
+
+        return `
+          <button type="button" data-select-month="${i}"
+            class="month-pill shrink-0 px-3 py-2 rounded-xl border text-right transition cursor-pointer min-w-[82px] ${
+              isActive
+                ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+            }">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold">${name}</span>
+              <span class="w-2 h-2 rounded-full ${dotClass}"></span>
+            </div>
+            <div class="text-[10px] font-medium ${isActive ? 'text-slate-300' : 'text-slate-500'} tabular-nums">
+              ✓ ${m.checkedCount}/${m.itemCount}
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      strip.querySelectorAll('.month-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedMonth = Number(btn.dataset.selectMonth);
+          state.viewMode = 'month';
+          openLedgerKey = null;
+          saveState();
+          renderAll();
+        });
+      });
+    }
+
+    function sectionVarianceHtml(secMetrics) {
+      if (secMetrics.entered === 0) {
+        return `<span class="text-[11px] font-medium text-slate-400">لم يُسجّل صرف بعد</span>`;
+      }
+      const d = secMetrics.variance;
+      if (d > 0) {
+        return `<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md tabular-nums">صرفت: ${fmtSAR(secMetrics.actual)} | باقي: ${fmtSAR(d)}</span>`;
+      }
+      if (d < 0) {
+        return `<span class="text-[11px] font-bold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-md tabular-nums">صرفت: ${fmtSAR(secMetrics.actual)} | زيادة: ${fmtSAR(Math.abs(d))}</span>`;
+      }
+      return `<span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md tabular-nums">صرفت: ${fmtSAR(secMetrics.actual)} (مكتمل)</span>`;
+    }
+
+    function buildSectionCard({ key, title, subtitle, color, items, arrayName, secMetrics }) {
+      const isOpen = !!state.openSections[key];
+      const log = getMonthLog(state.selectedMonth);
+
+      const rowsHtml = items.map((item, idx) => {
+        const isChecked = !!log.checks[item.key];
+        const entries = getItemEntries(state.selectedMonth, item.key);
+        const spent = entries.reduce((sum, e) => sum + (Number(e.amount) || 0), 0);
+        const planned = getItemPlanned(state.selectedMonth, item);
+        const isOverridden = isItemOverridden(state.selectedMonth, item.key);
+        const remaining = planned - spent;
+        const ratio = planned > 0 ? Math.min(100, Math.round((spent / planned) * 100)) : (spent > 0 ? 100 : 0);
+        const isLedgerOpen = openLedgerKey === item.key;
+
+        let barColor = 'bg-teal-500';
+        let remainHtml = `<span class="text-[11px] font-medium text-slate-500 tabular-nums">المتبقي: <strong>${fmtSAR(remaining)}</strong></span>`;
+        if (entries.length === 0) {
+          barColor = 'bg-slate-200';
+          remainHtml = `<span class="text-[11px] text-slate-400 tabular-nums">لم يُسجّل صرف • المخصص ${fmtSAR(planned)}</span>`;
+        } else if (remaining < 0) {
+          barColor = 'bg-rose-500';
+          remainHtml = `<span class="text-[11px] font-bold text-rose-700 tabular-nums">تجاوز بـ ${fmtSAR(Math.abs(remaining))}</span>`;
+        } else if (remaining === 0) {
+          barColor = 'bg-teal-600';
+          remainHtml = `<span class="text-[11px] font-bold text-teal-700">اكتمل المبلغ المخصص ✓</span>`;
+        } else if (itemPace(state.selectedMonth, item).fast) {
+          const pc = itemPace(state.selectedMonth, item);
+          barColor = 'bg-amber-500';
+          remainHtml = `<span class="text-[11px] font-bold text-amber-700 tabular-nums">أسرع من المعدل • صرفت ${Math.round(pc.ratio * 100)}% ومضى ${Math.round(pc.frac * 100)}% من الشهر</span>`;
+        } else if (ratio >= 80) {
+          barColor = 'bg-amber-500';
+          remainHtml = `<span class="text-[11px] font-bold text-amber-700 tabular-nums">قريب من الحد • متبقي ${fmtSAR(remaining)}</span>`;
+        } else {
+          barColor = 'bg-emerald-500';
+          remainHtml = `<span class="text-[11px] font-semibold text-emerald-700 tabular-nums">المتبقي: ${fmtSAR(remaining)}</span>`;
+        }
+
+        const ledgerHtml = isLedgerOpen ? `
+          <div class="mt-3 mr-8 bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <input type="number" id="newAmt_${escapeAttr(item.key)}" min="1" step="1" placeholder="المبلغ (ر.س)"
+                class="ledger-amt-input w-28 text-center font-bold text-slate-900 bg-white border border-teal-300 rounded-lg px-2 py-1.5 text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-500" />
+              <input type="text" id="newDesc_${escapeAttr(item.key)}" placeholder="وصف مختصر (مثلاً: قهوة، بنده...)"
+                class="ledger-desc-input flex-1 min-w-[140px] text-xs text-slate-800 bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-teal-400" />
+              <input type="date" id="newDate_${escapeAttr(item.key)}" value="${defaultEntryDate(state.selectedMonth)}"
+                min="${YEAR}-${pad2(state.selectedMonth + 1)}-01" max="${YEAR}-${pad2(state.selectedMonth + 1)}-${pad2(daysInMonth(state.selectedMonth))}"
+                class="ledger-date-input text-xs text-slate-700 bg-white border border-slate-200 rounded-lg px-2 py-1.5 tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-400" />
+              <button type="button" data-add-entry-key="${escapeAttr(item.key)}"
+                class="add-entry-btn px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold transition cursor-pointer shrink-0">
+                إضافة الدفعة
+              </button>
+            </div>
+            ${entries.length > 0 ? `
+              <div class="space-y-1.5 pt-2 border-t border-slate-200 max-h-48 overflow-y-auto">
+                ${entries.map((e, eIdx) => `
+                  <div class="flex items-center justify-between gap-2 bg-white border border-slate-100 rounded-lg px-2.5 py-1.5 text-xs">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="font-bold text-slate-900 tabular-nums shrink-0">${fmtSAR(e.amount)}</span>
+                      <span class="text-slate-600 truncate">${escapeHtml(e.desc || 'مصروف')}</span>
+                      <span class="text-[10px] text-slate-400 shrink-0 tabular-nums">${escapeHtml(formatEntryDate(e.date))}</span>
+                    </div>
+                    <button type="button" data-del-entry-key="${escapeAttr(item.key)}" data-del-entry-idx="${eIdx}" title="حذف العملية"
+                      class="del-entry-btn text-rose-500 hover:bg-rose-50 w-6 h-6 rounded-md flex items-center justify-center font-bold cursor-pointer shrink-0">×</button>
+                  </div>
+                `).join('')}
+              </div>
+            ` : `
+              <p class="text-[11px] text-slate-400 text-center py-1">لا توجد مصروفات مسجلة لهذا البند بعد — أضف أول مبلغ بالأعلى</p>
+            `}
+          </div>
+        ` : '';
+
+        return `
+          <div class="py-3.5 border-t border-slate-100 first:border-t-0 ${isChecked ? 'bg-teal-50/25 -mx-4 sm:-mx-5 px-4 sm:px-5' : ''}">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <!-- Checkbox + Name -->
+              <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                <button type="button" data-check-key="${escapeAttr(item.key)}" data-check-planned="${planned}"
+                  class="item-check custom-check shrink-0 ${isChecked ? 'checked' : ''}" title="${isChecked ? 'إلغاء التأشير' : 'تم سداد البند بالكامل'}">
+                  ${isChecked ? `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>` : ''}
+                </button>
+                ${editMode ? `
+                  <div class="flex items-center gap-1.5 flex-1 min-w-0">
+                    <input type="text" data-rename-arr="${arrayName}" data-rename-idx="${idx}" value="${escapeAttr(item.label)}"
+                      class="item-label-input flex-1 min-w-0 text-xs sm:text-sm font-medium text-slate-900 bg-teal-50/50 border border-teal-300 rounded-lg px-2 py-1 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                    <button type="button" data-del-arr="${arrayName}" data-del-idx="${idx}" title="حذف البند"
+                      class="item-delete-btn w-7 h-7 rounded-lg bg-rose-50 text-rose-600 hover:bg-rose-100 flex items-center justify-center shrink-0 cursor-pointer transition text-sm font-bold">×</button>
+                  </div>
+                ` : `
+                  <div class="min-w-0 flex-1">
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-xs sm:text-sm font-semibold ${isChecked ? 'line-through text-slate-400' : 'text-slate-800'} truncate">${escapeHtml(item.label)}</span>
+                      ${isOverridden ? `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-amber-100 text-amber-800 shrink-0">مخصّص</span>` : ''}
+                      ${entries.length > 0 ? `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-600 shrink-0 tabular-nums">${entries.length}</span>` : ''}
+                    </div>
+                    <div class="mt-0.5">${remainHtml}</div>
+                  </div>
+                `}
+              </div>
+
+              <!-- Planned + Actual Summary + Add Expense Button -->
+              <div class="flex items-center gap-2 mr-8 sm:mr-0 shrink-0">
+                ${editMode ? `
+                  <div class="flex flex-col items-center">
+                    <div class="flex items-center gap-1 mb-0.5">
+                      <span class="text-[10px] font-medium ${editScope === 'month' && isOverridden ? 'text-amber-700 font-bold' : 'text-slate-400'}">${editScope === 'month' ? (isOverridden ? 'حد الشهر ★' : 'حد الشهر') : 'الحد العام'}</span>
+                      ${editScope === 'month' && isOverridden ? `<button type="button" data-revert-key="${escapeAttr(item.key)}" class="revert-override-btn text-[10px] text-amber-700 hover:text-amber-900 font-bold cursor-pointer" title="إرجاع للحد الافتراضي (${fmtSAR(item.value)})">↺</button>` : ''}
+                    </div>
+                    <input type="number" data-plan-arr="${arrayName}" data-plan-idx="${idx}" min="0" step="25" value="${editScope === 'month' ? planned : item.value}"
+                      class="item-planned w-20 sm:w-24 text-center font-bold text-slate-800 ${editScope === 'month' && isOverridden ? 'bg-amber-50 border-amber-300' : 'bg-slate-50 border-slate-200'} border rounded-lg px-1.5 py-1.5 text-xs sm:text-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-400" />
+                  </div>
+                ` : `
+                  <div class="text-left pl-1 tabular-nums">
+                    <div class="text-xs sm:text-sm font-extrabold text-slate-900">${fmtSAR(spent)}</div>
+                    <div class="text-[10px] text-slate-400">من ${fmtSAR(planned)}</div>
+                  </div>
+                `}
+                <button type="button" data-toggle-ledger="${escapeAttr(item.key)}"
+                  class="toggle-ledger-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
+                    isLedgerOpen
+                      ? 'bg-slate-900 text-white'
+                      : 'bg-teal-50 text-teal-700 border border-teal-200 hover:bg-teal-100'
+                  }">
+                  <span>${isLedgerOpen ? 'إغلاق' : '+ صرف'}</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Item Progress Bar -->
+            <div class="mt-2 mr-8 h-1.5 bg-slate-100 rounded-full overflow-hidden">
+              <div class="h-full ${barColor} rounded-full transition-all duration-300" style="width:${ratio}%"></div>
+            </div>
+
+            ${ledgerHtml}
+          </div>
+        `;
+      }).join('');
+
+      const addItemHtml = editMode ? `
+        <button type="button" data-add-arr="${arrayName}"
+          class="item-add-btn mt-2 w-full py-2 rounded-xl border border-dashed border-teal-300 bg-teal-50/40 text-teal-700 hover:bg-teal-50 text-xs font-semibold transition cursor-pointer">
+          + إضافة بند جديد في هذا القسم
+        </button>
+      ` : '';
+
+      return `
+        <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+          <div class="w-full px-4 sm:px-5 py-4 flex flex-wrap items-center justify-between gap-3 hover:bg-slate-50/70 transition">
+            <div class="flex items-center gap-3 min-w-0 flex-1">
+              <span class="w-3 h-3 rounded-full shrink-0" style="background:${color}"></span>
+              <div class="min-w-0 flex-1">
+                ${editMode ? `
+                  <input type="text" data-rename-section="${key}" value="${escapeAttr(title)}"
+                    class="section-title-input w-full text-sm font-bold text-slate-900 bg-teal-50/50 border border-teal-300 rounded-lg px-2 py-1 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                ` : `
+                  <button type="button" data-toggle-section="${key}" class="section-toggle w-full text-right cursor-pointer">
+                    <h3 class="text-sm font-bold text-slate-900 truncate">${escapeHtml(title)}</h3>
+                  </button>
+                `}
+                <div class="flex flex-wrap items-center gap-2 mt-1">
+                  <span class="text-[11px] text-slate-500">${subtitle}</span>
+                  <span class="text-[11px] font-bold text-teal-700 bg-teal-50 px-1.5 py-0.5 rounded-md tabular-nums">✓ ${secMetrics.checked}/${secMetrics.count}</span>
+                  <span id="secVar_${key}">${sectionVarianceHtml(secMetrics)}</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" data-toggle-section="${key}" class="section-toggle flex items-center gap-2.5 shrink-0 cursor-pointer">
+              <div class="text-left">
+                <div class="text-[10px] text-slate-400">المخصص</div>
+                <div id="secPlanned_${key}" class="text-sm sm:text-base font-extrabold text-slate-900 tabular-nums">${fmtSAR(secMetrics.planned)}</div>
+              </div>
+              <svg class="w-4 h-4 text-slate-400 transition-transform ${isOpen ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+          </div>
+          <div class="${isOpen ? 'block' : 'hidden'} px-4 sm:px-5 pb-4">
+            ${rowsHtml}
+            ${addItemHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    function buildSurplusSectionCard(m) {
+      const isOpen = state.openSections.surplus !== false;
+      const log = getMonthLog(state.selectedMonth);
+      const isSaved = !!log.surplusSaved;
+      const title = state.sectionTitles.surplus || 'القسم الرابع: الفائض الشهري';
+      const plannedSurplus = m.monthIncome - m.plannedTotal;
+      const effectiveSurplus = m.surplusEffective;
+      const surplusDiff = effectiveSurplus - plannedSurplus;
+      const plannedPct = pct(plannedSurplus, m.monthIncome);
+      const effectivePct = pct(effectiveSurplus, m.monthIncome);
+      const barWidth = m.monthIncome > 0 ? Math.max(0, Math.min(100, Math.round((Math.max(0, effectiveSurplus) / m.monthIncome) * 100))) : 0;
+
+      let statusBadge = `<span class="text-[11px] font-medium text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md tabular-nums">مطابق للمتوقع</span>`;
+      if (m.enteredItemsCount > 0) {
+        if (surplusDiff > 0) {
+          statusBadge = `<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md tabular-nums">+${fmtSAR(surplusDiff)} زيادة عن المتوقع</span>`;
+        } else if (surplusDiff < 0) {
+          statusBadge = `<span class="text-[11px] font-bold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-md tabular-nums">${fmtSAR(surplusDiff)} أقل من المتوقع</span>`;
+        }
+      } else {
+        statusBadge = `<span class="text-[11px] font-medium text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md">حسب الخطة الحالية</span>`;
+      }
+
+      const diffLabel = surplusDiff > 0 ? 'زيادة عن المتوقع' : (surplusDiff < 0 ? 'نقص عن المتوقع' : 'مطابق للمتوقع');
+      const diffColor = surplusDiff > 0 ? 'text-emerald-700' : (surplusDiff < 0 ? 'text-rose-700' : 'text-slate-700');
+      const effColor = effectiveSurplus >= 0 ? 'text-teal-700' : 'text-rose-700';
+      const effBar = effectiveSurplus >= 0 ? 'bg-teal-600' : 'bg-rose-500';
+      const diffText = surplusDiff > 0 ? `+${fmtSAR(surplusDiff)}` : fmtSAR(surplusDiff);
+
+      return `
+        <div class="bg-white border ${effectiveSurplus >= 0 ? 'border-teal-200' : 'border-rose-200'} rounded-2xl shadow-sm overflow-hidden">
+          <div class="w-full px-4 sm:px-5 py-4 flex flex-wrap items-center justify-between gap-3 ${effectiveSurplus >= 0 ? 'bg-teal-50/40 hover:bg-teal-50/70' : 'bg-rose-50/40 hover:bg-rose-50/70'} transition">
+            <div class="flex items-center gap-3 min-w-0 flex-1">
+              <span class="w-3 h-3 rounded-full shrink-0" style="background:${effectiveSurplus >= 0 ? '#0d9488' : '#e11d48'}"></span>
+              <div class="min-w-0 flex-1">
+                ${editMode ? `
+                  <input type="text" data-rename-section="surplus" value="${escapeAttr(title)}"
+                    class="section-title-input w-full text-sm font-bold text-slate-900 bg-white border border-teal-300 rounded-lg px-2 py-1 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                ` : `
+                  <button type="button" data-toggle-section="surplus" class="section-toggle w-full text-right cursor-pointer">
+                    <h3 class="text-sm font-bold text-slate-900 truncate">${escapeHtml(title)}</h3>
+                  </button>
+                `}
+                <div class="flex flex-wrap items-center gap-2 mt-1">
+                  <span class="text-[11px] text-slate-500">المتاح للادخار والطوارئ</span>
+                  <span id="sec4StatusBadge">${statusBadge}</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" data-toggle-section="surplus" class="section-toggle flex items-center gap-2.5 shrink-0 cursor-pointer">
+              <div class="text-left">
+                <div class="text-[10px] text-slate-500">الفائض المحدّث</div>
+                <div id="sec4HeaderVal" class="text-sm sm:text-base font-extrabold ${effColor} tabular-nums">${fmtSAR(effectiveSurplus)}</div>
+              </div>
+              <svg class="w-4 h-4 text-slate-400 transition-transform ${isOpen ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+          </div>
+          <div id="sec4Body" class="${isOpen ? 'block' : 'hidden'} px-4 sm:px-5 py-4 space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+                <div class="text-[11px] text-slate-500 mb-0.5">الفائض المتوقع (الخطة)</div>
+                <div id="sec4PlannedVal" class="text-base font-extrabold text-slate-900 tabular-nums">${fmtSAR(plannedSurplus)}</div>
+                <div id="sec4PlannedPct" class="text-[10px] text-slate-400 mt-0.5 tabular-nums">${plannedPct} من الدخل</div>
+              </div>
+              <div class="${effectiveSurplus >= 0 ? 'bg-teal-50/70 border-teal-200' : 'bg-rose-50/70 border-rose-200'} border rounded-xl p-3">
+                <div class="text-[11px] ${effectiveSurplus >= 0 ? 'text-teal-700' : 'text-rose-700'} mb-0.5">الفائض الفعلي / المحدّث</div>
+                <div id="sec4EffectiveVal" class="text-base font-extrabold ${effColor} tabular-nums">${fmtSAR(effectiveSurplus)}</div>
+                <div id="sec4EffectivePct" class="text-[10px] ${effectiveSurplus >= 0 ? 'text-teal-600' : 'text-rose-600'} mt-0.5 tabular-nums">${effectivePct} من الدخل</div>
+              </div>
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+                <div class="text-[11px] text-slate-500 mb-0.5">الفرق عن المتوقع</div>
+                <div id="sec4DiffVal" class="text-base font-extrabold ${diffColor} tabular-nums">${diffText}</div>
+                <div id="sec4DiffLabel" class="text-[10px] text-slate-500 mt-0.5">${diffLabel}</div>
+              </div>
+            </div>
+            <div>
+              <div class="flex items-center justify-between text-[11px] text-slate-500 mb-1 tabular-nums">
+                <span id="sec4FormulaText">الدخل (${fmtSAR(m.monthIncome)}) − المخصص (${fmtSAR(m.plannedTotal)}) = ${fmtSAR(plannedSurplus)}</span>
+                <span id="sec4AnnualProj">${annualProjHtml()}</span>
+              </div>
+              <div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+                <div id="sec4Bar" class="h-full ${effBar} rounded-full transition-all duration-300" style="width:${barWidth}%"></div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-100">
+              <div class="flex items-center gap-2.5">
+                <button type="button" id="toggleSurplusSavedBtn" class="custom-check ${isSaved ? 'checked' : ''}" title="${isSaved ? 'إلغاء التأشير' : 'تأكيد تحويل الفائض للادخار'}">
+                  ${isSaved ? `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>` : ''}
+                </button>
+                <span class="text-xs font-semibold ${isSaved ? 'text-teal-700' : 'text-slate-700'}">
+                  ${isSaved ? 'تم تحويل الفائض للادخار لهذا الشهر ✓' : 'تأكيد تحويل الفائض للادخار / الطوارئ'}
+                </span>
+              </div>
+              <span class="text-[10px] text-slate-400">${MONTHS[state.selectedMonth]} ${YEAR}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function yearTotals() {
+      let surplusProj = 0, saved = 0, savedMonths = 0;
+      for (let i = 0; i < 12; i++) {
+        const m = computeMonthMetrics(i);
+        surplusProj += m.surplusEffective;
+        if (getMonthLog(i).surplusSaved) {
+          saved += Math.max(0, m.surplusEffective);
+          savedMonths++;
+        }
+      }
+      return { surplusProj, saved, savedMonths };
+    }
+
+    function annualProjHtml() {
+      const t = yearTotals();
+      return `فائض السنة المتوقع: <strong>${fmtSAR(t.surplusProj)}</strong>`;
+    }
+
+    function renderAlerts() {
+      const el = document.getElementById('alertsBanner');
+      if (!el) return;
+      const over = [], fast = [];
+      ['university', 'family', 'home'].forEach(sec => {
+        state[sec].forEach(item => {
+          const p = itemPace(state.selectedMonth, item);
+          if (p.over) over.push(`${item.label} (+${fmtSAR(p.spent - p.planned)})`);
+          else if (p.fast) fast.push(`${item.label} (${Math.round(p.ratio * 100)}%)`);
+        });
+      });
+      if (!over.length && !fast.length) {
+        el.className = 'hidden';
+        el.innerHTML = '';
+        return;
+      }
+      el.className = 'bg-white border border-amber-200 rounded-2xl p-4 shadow-sm space-y-1.5';
+      el.innerHTML = `
+        ${over.length ? `<div class="text-xs"><span class="font-bold text-rose-700">تجاوزت المخصص:</span> <span class="text-slate-700">${over.map(escapeHtml).join('، ')}</span></div>` : ''}
+        ${fast.length ? `<div class="text-xs"><span class="font-bold text-amber-700">تصرف أسرع من المعدل:</span> <span class="text-slate-700">${fast.map(escapeHtml).join('، ')}</span></div>` : ''}
+      `;
+    }
+
+    function renderSections() {
+      const container = document.getElementById('sectionsContainer');
+      const m = computeMonthMetrics(state.selectedMonth);
+
+      const ovCount = countMonthOverrides(state.selectedMonth);
+      const activeMonthName = MONTHS[state.selectedMonth];
+      const scopeBannerHtml = editMode ? `
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="text-xs sm:text-sm font-bold text-amber-900">نطاق تعديل الحدود والدخل</div>
+            <p class="text-[11px] text-amber-800/80 mt-0.5">${editScope === 'month' ? `أي تعديل على المبالغ أو الدخل سيُطبّق على <strong>${activeMonthName} ${YEAR} فقط</strong> دون تغيير باقي الأشهر.` : 'أي تعديل على المبالغ أو الدخل سيغيّر <strong>الخطة الأساسية لكل الأشهر</strong> غير المخصّصة.'}</p>
+          </div>
+          <div class="flex items-center gap-1.5 flex-wrap shrink-0">
+            <button type="button" id="scopeMonthBtn" class="px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${editScope === 'month' ? 'bg-amber-600 text-white shadow-sm' : 'bg-white text-amber-900 border border-amber-300 hover:bg-amber-100'}">${activeMonthName} فقط</button>
+            <button type="button" id="scopeGlobalBtn" class="px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${editScope === 'global' ? 'bg-slate-900 text-white shadow-sm' : 'bg-white text-slate-700 border border-slate-300 hover:bg-slate-100'}">كل الأشهر</button>
+            ${ovCount > 0 ? `<button type="button" id="clearMonthOverridesBtn" class="px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-white text-rose-600 border border-rose-200 hover:bg-rose-50 transition cursor-pointer">↺ إعادة ${activeMonthName} للافتراضي (${ovCount})</button>` : ''}
+          </div>
+        </div>
+      ` : '';
+
+      container.innerHTML = scopeBannerHtml + [
+        buildSectionCard({
+          key: 'university',
+          title: state.sectionTitles.university,
+          subtitle: 'الرسوم السنوية 33,000 ر.س',
+          color: '#4f46e5',
+          items: state.university,
+          arrayName: 'university',
+          secMetrics: m.bySec.university
+        }),
+        buildSectionCard({
+          key: 'family',
+          title: state.sectionTitles.family,
+          subtitle: 'بند موحّد للأهل',
+          color: '#059669',
+          items: state.family,
+          arrayName: 'family',
+          secMetrics: m.bySec.family
+        }),
+        buildSectionCard({
+          key: 'home',
+          title: state.sectionTitles.home,
+          subtitle: 'إيجار، فواتير، مقاضي ومعيشة',
+          color: '#d97706',
+          items: state.home,
+          arrayName: 'home',
+          secMetrics: m.bySec.home
+        }),
+        buildSurplusSectionCard(m)
+      ].join('');
+
+      const scopeMonthBtn = document.getElementById('scopeMonthBtn');
+      if (scopeMonthBtn) {
+        scopeMonthBtn.addEventListener('click', () => {
+          editScope = 'month';
+          renderAll();
+          showToast(`التعديل الآن مخصّص لـ ${MONTHS[state.selectedMonth]} فقط`);
+        });
+      }
+      const scopeGlobalBtn = document.getElementById('scopeGlobalBtn');
+      if (scopeGlobalBtn) {
+        scopeGlobalBtn.addEventListener('click', () => {
+          editScope = 'global';
+          renderAll();
+          showToast('التعديل الآن على الخطة الأساسية لكل الأشهر');
+        });
+      }
+      const clearOverridesBtn = document.getElementById('clearMonthOverridesBtn');
+      if (clearOverridesBtn) {
+        clearOverridesBtn.addEventListener('click', () => {
+          const log = getMonthLog(state.selectedMonth);
+          log.plannedOverrides = {};
+          log.incomeOverride = null;
+          saveState();
+          renderAll();
+          showToast(`تمت إعادة حدود ودخل ${MONTHS[state.selectedMonth]} للخطة الأساسية`);
+        });
+      }
+      container.querySelectorAll('.revert-override-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const log = getMonthLog(state.selectedMonth);
+          delete log.plannedOverrides[btn.dataset.revertKey];
+          saveState();
+          renderAll();
+          showToast('تم إرجاع البند للحد الافتراضي');
+        });
+      });
+
+      const surplusSavedBtn = document.getElementById('toggleSurplusSavedBtn');
+      if (surplusSavedBtn) {
+        surplusSavedBtn.addEventListener('click', () => {
+          const log = getMonthLog(state.selectedMonth);
+          log.surplusSaved = !log.surplusSaved;
+          saveState();
+          renderSections();
+          showToast(log.surplusSaved ? 'تم تأكيد تحويل الفائض للادخار ✓' : 'تم إلغاء تأكيد الادخار');
+        });
+      }
+
+      container.querySelectorAll('.section-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.toggleSection;
+          state.openSections[k] = !state.openSections[k];
+          saveState();
+          renderSections();
+        });
+      });
+
+      container.querySelectorAll('.item-check').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.checkKey;
+          const planned = Number(btn.dataset.checkPlanned) || 0;
+          const log = getMonthLog(state.selectedMonth);
+          const nextChecked = !log.checks[key];
+          log.checks[key] = nextChecked;
+          // If marking checked and no entries logged yet, add a single entry with planned amount
+          const existing = getItemEntries(state.selectedMonth, key);
+          if (nextChecked && existing.length === 0 && planned > 0) {
+            log.entries[key] = [{ amount: planned, desc: 'سداد المبلغ المخصص', date: defaultEntryDate(state.selectedMonth), auto: true }];
+          } else if (!nextChecked && existing.length > 0) {
+            // Unchecking removes only the payment that ✓ added automatically
+            const kept = existing.filter(e => !e.auto);
+            if (kept.length) log.entries[key] = kept; else delete log.entries[key];
+          }
+          saveState();
+          renderAll();
+          showToast(nextChecked ? 'تم التأشير كمكتمل ✓' : 'تم إلغاء التأشير');
+        });
+      });
+
+      container.querySelectorAll('.toggle-ledger-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.toggleLedger;
+          openLedgerKey = openLedgerKey === key ? null : key;
+          renderSections();
+          if (openLedgerKey) {
+            const inp = document.getElementById(`newAmt_${openLedgerKey}`);
+            if (inp) inp.focus();
+          }
+        });
+      });
+
+      function submitNewEntry(key) {
+        const amtEl = document.getElementById(`newAmt_${key}`);
+        const descEl = document.getElementById(`newDesc_${key}`);
+        const amt = Number(amtEl?.value);
+        if (!amt || amt <= 0) {
+          showToast('أدخل مبلغاً صحيحاً أكبر من صفر');
+          if (amtEl) amtEl.focus();
+          return;
+        }
+        const desc = (descEl?.value || '').trim() || 'مصروف';
+        const dateEl = document.getElementById(`newDate_${key}`);
+        const dateVal = /^\d{4}-\d{2}-\d{2}$/.test(dateEl?.value || '') ? dateEl.value : defaultEntryDate(state.selectedMonth);
+        const log = getMonthLog(state.selectedMonth);
+        if (!Array.isArray(log.entries[key])) log.entries[key] = [];
+        log.entries[key].unshift({ amount: amt, desc, date: dateVal });
+        // Newest date first (stable for same date)
+        log.entries[key] = log.entries[key]
+          .map((e, i) => ({ e, i }))
+          .sort((a, b) => (entrySortKey(b.e).localeCompare(entrySortKey(a.e))) || (a.i - b.i))
+          .map(x => x.e);
+        saveState();
+        renderAll();
+        const freshAmt = document.getElementById(`newAmt_${key}`);
+        if (freshAmt) freshAmt.focus();
+        showToast(`تمت إضافة ${fmtSAR(amt)} ✓`);
+      }
+
+      container.querySelectorAll('.add-entry-btn').forEach(btn => {
+        btn.addEventListener('click', () => submitNewEntry(btn.dataset.addEntryKey));
+      });
+
+      container.querySelectorAll('.ledger-amt-input, .ledger-desc-input, .ledger-date-input').forEach(inp => {
+        inp.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            const key = inp.id.replace(/^new(Amt|Desc|Date)_/, '');
+            submitNewEntry(key);
+          }
+        });
+      });
+
+      container.querySelectorAll('.del-entry-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.delEntryKey;
+          const eIdx = Number(btn.dataset.delEntryIdx);
+          const log = getMonthLog(state.selectedMonth);
+          if (Array.isArray(log.entries[key])) {
+            log.entries[key].splice(eIdx, 1);
+            if (log.entries[key].length === 0) {
+              delete log.entries[key];
+            }
+            saveState();
+            renderAll();
+            showToast('تم حذف الدفعة');
+          }
+        });
+      });
+
+      container.querySelectorAll('.item-planned').forEach(inp => {
+        inp.addEventListener('input', () => {
+          const val = Math.max(0, Number(inp.value) || 0);
+          const item = state[inp.dataset.planArr][Number(inp.dataset.planIdx)];
+          if (editScope === 'month') {
+            const log = getMonthLog(state.selectedMonth);
+            if (val === (Number(item.value) || 0)) {
+              delete log.plannedOverrides[item.key];
+            } else {
+              log.plannedOverrides[item.key] = val;
+            }
+          } else {
+            item.value = val;
+          }
+          saveState();
+          updateKPIsAndChart();
+          renderMonthStrip();
+        });
+      });
+
+      container.querySelectorAll('.section-title-input').forEach(inp => {
+        inp.addEventListener('input', () => {
+          state.sectionTitles[inp.dataset.renameSection] = inp.value;
+          saveState();
+          updateKPIsAndChart();
+        });
+      });
+
+      container.querySelectorAll('.item-label-input').forEach(inp => {
+        inp.addEventListener('input', () => {
+          state[inp.dataset.renameArr][Number(inp.dataset.renameIdx)].label = inp.value;
+          saveState();
+        });
+      });
+
+      container.querySelectorAll('.item-delete-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const arr = btn.dataset.delArr;
+          const idx = Number(btn.dataset.delIdx);
+          const item = state[arr][idx];
+          if (!item) return;
+          let entryCount = 0;
+          for (let i = 0; i < 12; i++) entryCount += getItemEntries(i, item.key).length;
+          askConfirm({
+            title: 'حذف البند؟',
+            body: `سيُحذف «${item.label || 'بند'}» من كل أشهر ${YEAR}${entryCount ? ` مع ${entryCount} دفعة مسجّلة عليه` : ''}. لا يمكن التراجع.`,
+            okText: 'نعم، احذف',
+            onOk: () => {
+              state[arr].splice(idx, 1);
+              for (let i = 0; i < 12; i++) {
+                const log = getMonthLog(i);
+                delete log.checks[item.key];
+                delete log.entries[item.key];
+                delete log.plannedOverrides[item.key];
+              }
+              if (openLedgerKey === item.key) openLedgerKey = null;
+              saveState();
+              renderAll();
+              showToast('تم حذف البند');
+            }
+          });
+        });
+      });
+
+      container.querySelectorAll('.item-add-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const arr = btn.dataset.addArr;
+          state[arr].push({
+            key: 'custom_' + Date.now(),
+            label: 'بند جديد',
+            value: 0
+          });
+          saveState();
+          renderAll();
+          const newIdx = state[arr].length - 1;
+          const newInp = container.querySelector(`[data-rename-arr="${arr}"][data-rename-idx="${newIdx}"]`);
+          if (newInp) {
+            newInp.focus();
+            newInp.select();
+          }
+        });
+      });
+    }
+
+    function updateKPIsAndChart() {
+      const m = computeMonthMetrics(state.selectedMonth);
+
+      ['university', 'family', 'home'].forEach(k => {
+        const sp = document.getElementById(`secPlanned_${k}`);
+        const sv = document.getElementById(`secVar_${k}`);
+        if (sp) sp.textContent = fmtSAR(m.bySec[k].planned);
+        if (sv) sv.innerHTML = sectionVarianceHtml(m.bySec[k]);
+      });
+
+      const surplusCard = document.getElementById('surplusCard');
+      document.getElementById('kpiSurplus').textContent = fmtSAR(m.surplusEffective);
+      document.getElementById('kpiSurplusPct').textContent = pct(m.surplusEffective, m.monthIncome);
+      if (m.surplusEffective >= 0) {
+        surplusCard.className = 'rounded-2xl p-4 sm:p-5 border transition shadow-sm bg-gradient-to-br from-emerald-400 to-teal-500 text-white border-emerald-500';
+        document.getElementById('kpiSurplusHint').textContent = m.enteredItemsCount > 0 ? 'محدّث حسب المصاريف المسجلة' : 'الفائض المتوقع حسب الخطة';
+      } else {
+        surplusCard.className = 'rounded-2xl p-4 sm:p-5 border transition shadow-sm bg-gradient-to-br from-rose-600 to-red-700 text-white border-rose-700';
+        document.getElementById('kpiSurplusHint').textContent = 'عجز شهري — راجع المصروفات';
+      }
+
+      document.getElementById('kpiActualTotal').textContent = fmtSAR(m.actualEnteredTotal);
+      document.getElementById('kpiPlannedTotal').textContent = `المخصص الشهري: ${fmtSAR(m.plannedTotal)}`;
+
+      const diff = m.varianceComparedToPlanned;
+      const vBadge = document.getElementById('kpiVarianceBadge');
+      const vType = document.getElementById('kpiDiffType');
+      const vAmt = document.getElementById('kpiVarianceAmount');
+      const vHint = document.getElementById('kpiVarianceHint');
+
+      if (m.enteredItemsCount === 0) {
+        vAmt.textContent = '0 ر.س';
+        vAmt.className = 'text-xl sm:text-2xl font-extrabold text-slate-400 tabular-nums';
+        vBadge.textContent = 'لم يُسجّل';
+        vBadge.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-500';
+        vType.textContent = '—';
+        vType.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-500';
+        vHint.textContent = 'اضغط + صرف لإضافة أول عملية';
+      } else if (diff > 0) {
+        vAmt.textContent = `+${fmtSAR(diff)}`;
+        vAmt.className = 'text-xl sm:text-2xl font-extrabold text-emerald-700 tabular-nums';
+        vBadge.textContent = 'ضمن الحد';
+        vBadge.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700';
+        vType.textContent = 'متبقٍ / وفر';
+        vType.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700';
+        vHint.textContent = `متبقٍ من البنود المسجلة ${fmtSAR(diff)}`;
+      } else if (diff < 0) {
+        vAmt.textContent = fmtSAR(diff);
+        vAmt.className = 'text-xl sm:text-2xl font-extrabold text-rose-700 tabular-nums';
+        vBadge.textContent = 'تجاوز';
+        vBadge.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700';
+        vType.textContent = 'أعلى من المخصص';
+        vType.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700';
+        vHint.textContent = `تجاوزت المخصص بـ ${fmtSAR(Math.abs(diff))}`;
+      } else {
+        vAmt.textContent = '0 ر.س';
+        vAmt.className = 'text-xl sm:text-2xl font-extrabold text-teal-700 tabular-nums';
+        vBadge.textContent = 'مطابق';
+        vBadge.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700';
+        vType.textContent = 'دقيق';
+        vType.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700';
+        vHint.textContent = 'الصرف الفعلي مطابق للمخصص';
+      }
+
+      const progPct = m.itemCount > 0 ? Math.round((m.checkedCount / m.itemCount) * 100) : 0;
+      document.getElementById('kpiProgressPct').textContent = `${progPct}%`;
+      document.getElementById('kpiProgressCount').textContent = `${m.checkedCount} / ${m.itemCount}`;
+      document.getElementById('kpiProgressBar').style.width = `${progPct}%`;
+
+      const sec4Header = document.getElementById('sec4HeaderVal');
+      if (sec4Header) {
+        const plannedSurplus = m.monthIncome - m.plannedTotal;
+        const effectiveSurplus = m.surplusEffective;
+        const surplusDiff = effectiveSurplus - plannedSurplus;
+        const effColor = effectiveSurplus >= 0 ? 'text-teal-700' : 'text-rose-700';
+        const diffColor = surplusDiff > 0 ? 'text-emerald-700' : (surplusDiff < 0 ? 'text-rose-700' : 'text-slate-700');
+        const diffLabel = surplusDiff > 0 ? 'زيادة عن المتوقع' : (surplusDiff < 0 ? 'نقص عن المتوقع' : 'مطابق للمتوقع');
+        const diffText = surplusDiff > 0 ? `+${fmtSAR(surplusDiff)}` : fmtSAR(surplusDiff);
+        const barWidth = m.monthIncome > 0 ? Math.max(0, Math.min(100, Math.round((Math.max(0, effectiveSurplus) / m.monthIncome) * 100))) : 0;
+
+        sec4Header.textContent = fmtSAR(effectiveSurplus);
+        sec4Header.className = `text-sm sm:text-base font-extrabold ${effColor} tabular-nums`;
+        const s4p = document.getElementById('sec4PlannedVal');
+        if (s4p) s4p.textContent = fmtSAR(plannedSurplus);
+        const s4pp = document.getElementById('sec4PlannedPct');
+        if (s4pp) s4pp.textContent = `${pct(plannedSurplus, m.monthIncome)} من الدخل`;
+        const s4e = document.getElementById('sec4EffectiveVal');
+        if (s4e) {
+          s4e.textContent = fmtSAR(effectiveSurplus);
+          s4e.className = `text-base font-extrabold ${effColor} tabular-nums`;
+        }
+        const s4ep = document.getElementById('sec4EffectivePct');
+        if (s4ep) s4ep.textContent = `${pct(effectiveSurplus, m.monthIncome)} من الدخل`;
+        const s4d = document.getElementById('sec4DiffVal');
+        if (s4d) {
+          s4d.textContent = diffText;
+          s4d.className = `text-base font-extrabold ${diffColor} tabular-nums`;
+        }
+        const s4dl = document.getElementById('sec4DiffLabel');
+        if (s4dl) s4dl.textContent = diffLabel;
+        const s4f = document.getElementById('sec4FormulaText');
+        if (s4f) s4f.textContent = `الدخل (${fmtSAR(m.monthIncome)}) − المخصص (${fmtSAR(m.plannedTotal)}) = ${fmtSAR(plannedSurplus)}`;
+        const s4a = document.getElementById('sec4AnnualProj');
+        if (s4a) s4a.innerHTML = annualProjHtml();
+        const s4b = document.getElementById('sec4Bar');
+        if (s4b) {
+          s4b.style.width = `${barWidth}%`;
+          s4b.className = `h-full ${effectiveSurplus >= 0 ? 'bg-teal-600' : 'bg-rose-500'} rounded-full transition-all duration-300`;
+        }
+        const s4sb = document.getElementById('sec4StatusBadge');
+        if (s4sb) {
+          if (m.enteredItemsCount > 0) {
+            if (surplusDiff > 0) s4sb.innerHTML = `<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md tabular-nums">+${fmtSAR(surplusDiff)} زيادة عن المتوقع</span>`;
+            else if (surplusDiff < 0) s4sb.innerHTML = `<span class="text-[11px] font-bold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-md tabular-nums">${fmtSAR(surplusDiff)} أقل من المتوقع</span>`;
+            else s4sb.innerHTML = `<span class="text-[11px] font-medium text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md tabular-nums">مطابق للمتوقع</span>`;
+          } else {
+            s4sb.innerHTML = `<span class="text-[11px] font-medium text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md">حسب الخطة الحالية</span>`;
+          }
+        }
+      }
+
+      const uniAnnual = m.bySec.university.planned * 12;
+      const uniGap = uniAnnual - TUITION_ANNUAL_TARGET;
+      document.getElementById('uniAnnualBox').textContent = fmtSAR(uniAnnual);
+      document.getElementById('uniReserveBox').textContent = `${uniGap >= 0 ? '+' : ''}${fmtSAR(uniGap)}`;
+      document.getElementById('uniReserveBox').className = uniGap >= 0 ? 'font-bold text-emerald-300 tabular-nums' : 'font-bold text-rose-300 tabular-nums';
+
+      const summaryItems = [
+        { k: 'university', color: '#4f46e5' },
+        { k: 'family', color: '#059669' },
+        { k: 'home', color: '#d97706' }
+      ];
+      document.getElementById('sectionSummaryList').innerHTML = summaryItems.map(s => {
+        const sec = m.bySec[s.k];
+        let diffText = '—';
+        let diffCls = 'text-slate-400';
+        if (sec.entered > 0) {
+          if (sec.variance > 0) { diffText = `باقي ${fmt(sec.variance)}`; diffCls = 'text-emerald-700 font-bold'; }
+          else if (sec.variance < 0) { diffText = `زيادة ${fmt(Math.abs(sec.variance))}`; diffCls = 'text-rose-700 font-bold'; }
+          else { diffText = 'مطابق'; diffCls = 'text-teal-700 font-semibold'; }
+        }
+        return `
+          <div class="flex items-center justify-between text-xs">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:${s.color}"></span>
+              <span class="text-slate-700 truncate">${escapeHtml(state.sectionTitles[s.k])}</span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0 tabular-nums">
+              <span class="font-bold text-slate-900">${fmtSAR(sec.actual)}</span>
+              <span class="text-[11px] ${diffCls} min-w-[68px] text-left">${diffText}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      renderBreakdown(m);
+      renderAlerts();
+    }
+
+    // Per-item horizontal bars: planned (grey track) vs actual (green, red if over)
+    function renderBreakdown(m) {
+      const el = document.getElementById('breakdownChart');
+      if (!el) return;
+      const groups = [
+        { k: 'university', color: '#4f46e5' },
+        { k: 'family', color: '#059669' },
+        { k: 'home', color: '#d97706' }
+      ];
+      const rows = [];
+      groups.forEach(g => state[g.k].forEach(item => {
+        const planned = getItemPlanned(state.selectedMonth, item);
+        const spent = getItemSpent(state.selectedMonth, item.key);
+        rows.push({ g, label: item.label, planned, spent });
+      }));
+      const max = Math.max(1, ...rows.map(r => Math.max(r.planned, r.spent)));
+      el.innerHTML = rows.map(r => {
+        const pW = (r.planned / max) * 100;
+        const within = Math.min(r.spent, r.planned);
+        const aW = (within / max) * 100;
+        const oW = (Math.max(0, r.spent - r.planned) / max) * 100;
+        return `
+          <div>
+            <div class="flex items-center justify-between gap-2 text-[11px] mb-1">
+              <div class="flex items-center gap-1.5 min-w-0">
+                <span class="w-1.5 h-3 rounded-sm shrink-0" style="background:${r.g.color}"></span>
+                <span class="text-slate-700 truncate">${escapeHtml(r.label)}</span>
+              </div>
+              <span class="tabular-nums shrink-0 ${r.spent > r.planned ? 'text-rose-700 font-bold' : 'text-slate-500'}">${fmt(r.spent)} / ${fmt(r.planned)}</span>
+            </div>
+            <div class="relative h-2 w-full rounded-full bg-slate-50 overflow-hidden">
+              <div class="absolute inset-y-0 right-0 bg-slate-200 rounded-full" style="width:${pW}%"></div>
+              <div class="absolute inset-y-0 right-0 bg-emerald-400 rounded-full" style="width:${aW}%"></div>
+              ${oW > 0 ? `<div class="absolute inset-y-0 bg-rose-500 rounded-l-full" style="right:${pW}%;width:${oW}%"></div>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderYearView() {
+      let yrIncomeTotal = 0;
+      let yrPlanned = 0;
+      let yrActual = 0;
+      let yrVariance = 0;
+      const rows = MONTHS.map((name, i) => {
+        const m = computeMonthMetrics(i);
+        yrIncomeTotal += m.monthIncome;
+        yrPlanned += m.plannedTotal;
+        yrActual += m.actualEnteredTotal;
+        yrVariance += m.varianceComparedToPlanned;
+
+        let diffHtml = '<span class="text-slate-400">—</span>';
+        if (m.enteredItemsCount > 0) {
+          if (m.varianceComparedToPlanned > 0) diffHtml = `<span class="text-emerald-700 font-bold">+${fmtSAR(m.varianceComparedToPlanned)} وفر</span>`;
+          else if (m.varianceComparedToPlanned < 0) diffHtml = `<span class="text-rose-700 font-bold">${fmtSAR(m.varianceComparedToPlanned)} زيادة</span>`;
+          else diffHtml = `<span class="text-teal-700 font-semibold">مطابق</span>`;
+        }
+
+        const isDone = m.itemCount > 0 && m.checkedCount === m.itemCount;
+        const statusHtml = isDone
+          ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">مكتمل ✓</span>`
+          : (m.checkedCount > 0 || m.enteredItemsCount > 0
+              ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-700">قيد التنفيذ</span>`
+              : `<span class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-500">لم يبدأ</span>`);
+
+        return `
+          <tr data-open-month="${i}" class="year-row hover:bg-slate-50 cursor-pointer transition">
+            <td class="py-3 font-bold text-slate-900">${name} ${YEAR}</td>
+            <td class="py-3 text-center font-semibold text-teal-700">✓ ${m.checkedCount}/${m.itemCount}</td>
+            <td class="py-3 text-center">${fmtSAR(m.plannedTotal)}</td>
+            <td class="py-3 text-center font-semibold">${m.enteredItemsCount > 0 ? fmtSAR(m.actualEnteredTotal) : '—'}</td>
+            <td class="py-3 text-center">${diffHtml}</td>
+            <td class="py-3 text-center">${statusHtml}</td>
+          </tr>
+        `;
+      }).join('');
+
+      document.getElementById('yrIncome').textContent = fmtSAR(yrIncomeTotal);
+      document.getElementById('yrPlanned').textContent = fmtSAR(yrPlanned);
+      document.getElementById('yrActual').textContent = fmtSAR(yrActual);
+      document.getElementById('yrVariance').textContent = `${yrVariance > 0 ? '+' : ''}${fmtSAR(yrVariance)}`;
+      document.getElementById('yrVarianceNote').textContent = yrVariance > 0
+        ? 'وفر إجمالي عن المخصص المسجّل'
+        : (yrVariance < 0 ? 'تجاوز إجمالي عن المخصص المسجّل' : 'متوازن حتى الآن');
+
+      const t = yearTotals();
+      document.getElementById('yrSaved').textContent = fmtSAR(t.saved);
+      document.getElementById('yrSavedNote').textContent = `${t.savedMonths} من 12 شهراً`;
+      const sp = document.getElementById('yrSurplusProj');
+      sp.textContent = fmtSAR(t.surplusProj);
+      sp.className = `text-xl sm:text-2xl font-extrabold tabular-nums ${t.surplusProj >= 0 ? 'text-slate-900' : 'text-rose-700'}`;
+
+      document.getElementById('yearTableBody').innerHTML = rows;
+      document.querySelectorAll('.year-row').forEach(tr => {
+        tr.addEventListener('click', () => {
+          state.selectedMonth = Number(tr.dataset.openMonth);
+          state.viewMode = 'month';
+          saveState();
+          renderAll();
+        });
+      });
+    }
+
+    function renderAll() {
+      syncHeader();
+      renderMonthStrip();
+      const curLog = getMonthLog(state.selectedMonth);
+      const hasIncOv = curLog.incomeOverride !== null && curLog.incomeOverride !== undefined;
+      document.getElementById('incomeInput').value = getMonthIncome(state.selectedMonth);
+      const incBadge = document.getElementById('incomeOverrideBadge');
+      if (incBadge) incBadge.classList.toggle('hidden', !hasIncOv);
+      const incInput = document.getElementById('incomeInput');
+      incInput.readOnly = !editMode;
+      incInput.classList.toggle('bg-slate-100', !editMode);
+      incInput.classList.toggle('bg-white', editMode);
+      document.getElementById('incomeLockHint').textContent = editMode
+        ? (editScope === 'month' ? `يُطبَّق على ${MONTHS[state.selectedMonth]} فقط` : 'يُطبَّق على كل الأشهر غير المخصّصة')
+        : 'لتعديل الدخل افتح «الإعدادات والحدود»';
+      const dot = document.getElementById('backupDot');
+      if (dot) {
+        const stale = !state.lastBackupAt || (Date.now() - state.lastBackupAt) > 14 * 864e5;
+        dot.classList.toggle('hidden', !(stale && hasAnyData()));
+      }
+      if (state.viewMode === 'year') {
+        renderYearView();
+      } else {
+        renderSections();
+        updateKPIsAndChart();
+      }
+    }
+
+    function buildSummaryText() {
+      const m = computeMonthMetrics(state.selectedMonth);
+      const log = getMonthLog(state.selectedMonth);
+      const mName = `${MONTHS[state.selectedMonth]} ${YEAR}`;
+      const lines = [
+        `${state.appTitle || 'My Budget'} — ${mName}`,
+        `الدخل الشهري: ${fmtSAR(m.monthIncome)} | الإنجاز: ${m.checkedCount}/${m.itemCount}`,
+        ``
+      ];
+      ['university', 'family', 'home'].forEach((secKey, idx) => {
+        const s = m.bySec[secKey];
+        const vTxt = s.entered === 0 ? 'لم يُسجّل' : (s.variance > 0 ? `متبقٍ ${fmt(s.variance)}` : (s.variance < 0 ? `زيادة ${fmt(Math.abs(s.variance))}` : 'مطابق'));
+        lines.push(`${idx + 1}) ${state.sectionTitles[secKey]}: صرفت ${fmtSAR(s.actual)} من ${fmtSAR(s.planned)} (${vTxt})`);
+        state[secKey].forEach(item => {
+          const chk = log.checks[item.key] ? '✓' : '○';
+          const spent = getItemSpent(state.selectedMonth, item.key);
+          const count = getItemEntries(state.selectedMonth, item.key).length;
+          const cntTxt = count > 0 ? ` (${count} دفعات)` : '';
+          lines.push(`   ${chk} ${item.label}: ${fmt(spent)} / ${fmt(getItemPlanned(state.selectedMonth, item))} ر.س${cntTxt}`);
+        });
+        lines.push('');
+      });
+      const plannedSurplus = m.monthIncome - m.plannedTotal;
+      const savedTxt = log.surplusSaved ? ' (تم التحويل للادخار ✓)' : '';
+      lines.push(`4) ${state.sectionTitles.surplus || 'القسم الرابع: الفائض الشهري'}: المتوقع ${fmtSAR(plannedSurplus)} | المحدّث ${fmtSAR(m.surplusEffective)}${savedTxt}`);
+      lines.push(`إجمالي الفعلي المسجّل: ${fmtSAR(m.actualEnteredTotal)} من مخصص ${fmtSAR(m.plannedTotal)}`);
+      return lines.join('\n');
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('تم نسخ ملخص الشهر إلى الحافظة'))
+          .catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('تم نسخ ملخص الشهر إلى الحافظة');
+      } catch (e) {
+        showToast('تعذّر النسخ تلقائياً');
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.getElementById('incomeInput').addEventListener('click', () => {
+      if (!editMode) showToast('لتعديل الدخل افتح «الإعدادات والحدود»');
+    });
+
+    document.getElementById('incomeInput').addEventListener('input', (e) => {
+      if (!editMode) return;
+      const val = Math.max(0, Number(e.target.value) || 0);
+      const log = getMonthLog(state.selectedMonth);
+      if (editScope === 'month') {
+        if (val === (Number(state.income) || 0)) {
+          log.incomeOverride = null;
+        } else {
+          log.incomeOverride = val;
+        }
+      } else {
+        state.income = val;
+      }
+      const incBadge = document.getElementById('incomeOverrideBadge');
+      if (incBadge) incBadge.classList.toggle('hidden', log.incomeOverride === null || log.incomeOverride === undefined);
+      saveState();
+      updateKPIsAndChart();
+      renderMonthStrip();
+    });
+
+    document.getElementById('toggleYearViewBtn').addEventListener('click', () => {
+      state.viewMode = state.viewMode === 'year' ? 'month' : 'year';
+      saveState();
+      renderAll();
+    });
+
+    document.getElementById('toggleEditModeBtn').addEventListener('click', () => {
+      editMode = !editMode;
+      if (editMode && state.viewMode === 'year') {
+        state.viewMode = 'month';
+        saveState();
+      }
+      renderAll();
+      showToast(editMode ? 'يمكنك الآن تغيير حدود هذا الشهر فقط أو كل الأشهر' : 'تم حفظ التعديلات وإغلاق وضع الإعدادات');
+    });
+
+    document.getElementById('appTitleInput').addEventListener('input', (e) => {
+      state.appTitle = e.target.value;
+      document.title = `${state.appTitle || 'My Budget'} — 2027`;
+      document.getElementById('appTitleHeading').textContent = state.appTitle || 'My Budget';
+      saveState();
+    });
+
+    document.getElementById('copySummaryBtn').addEventListener('click', () => {
+      copyText(buildSummaryText());
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      document.getElementById('resetModal').classList.remove('hidden');
+    });
+
+    document.getElementById('cancelResetBtn').addEventListener('click', () => {
+      document.getElementById('resetModal').classList.add('hidden');
+    });
+
+    document.getElementById('confirmResetBtn').addEventListener('click', () => {
+      editMode = false;
+      openLedgerKey = null;
+      const keepBackupAt = state.lastBackupAt;
+      state = getDefaultState();
+      if (keepBackupAt) state.lastBackupAt = keepBackupAt;
+      saveState();
+      document.getElementById('resetModal').classList.add('hidden');
+      renderAll();
+      showToast('تمت استعادة القيم المعتمدة');
+    });
+
+    // ---- Confirm modal ----
+    document.getElementById('confirmCancelBtn').addEventListener('click', () => {
+      confirmHandler = null;
+      document.getElementById('confirmModal').classList.add('hidden');
+    });
+    document.getElementById('confirmOkBtn').addEventListener('click', () => {
+      const fn = confirmHandler;
+      confirmHandler = null;
+      document.getElementById('confirmModal').classList.add('hidden');
+      if (fn) fn();
+    });
+
+    // ---- Backup: export / import ----
+    function updateLastBackupText() {
+      const el = document.getElementById('lastBackupText');
+      if (!state.lastBackupAt) { el.textContent = 'آخر نسخة: لم تُحفظ بعد'; return; }
+      const d = new Date(state.lastBackupAt);
+      const days = Math.floor((Date.now() - state.lastBackupAt) / 864e5);
+      el.textContent = `آخر نسخة: ${pad2(d.getDate())}/${pad2(d.getMonth() + 1)}/${d.getFullYear()}${days > 0 ? ` (قبل ${days} يوم)` : ' (اليوم)'}`;
+    }
+
+    document.getElementById('backupBtn').addEventListener('click', () => {
+      updateLastBackupText();
+      document.getElementById('backupModal').classList.remove('hidden');
+    });
+    document.getElementById('closeBackupBtn').addEventListener('click', () => {
+      document.getElementById('backupModal').classList.add('hidden');
+    });
+
+    document.getElementById('exportBtn').addEventListener('click', async () => {
+      const now = new Date();
+      state.lastBackupAt = now.getTime();
+      saveState();
+      const payload = JSON.stringify({ app: 'my-budget-2027', version: 7, exportedAt: now.toISOString(), state }, null, 2);
+      const name = `My-Budget-2027-backup-${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}.json`;
+      const file = new File([payload], name, { type: 'application/json' });
+      try {
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title: name });
+        } else {
+          const url = URL.createObjectURL(file);
+          const a = document.createElement('a');
+          a.href = url; a.download = name;
+          document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 2000);
+        }
+        showToast('تم تجهيز ملف النسخة الاحتياطية ✓');
+      } catch (e) {
+        if (e && e.name !== 'AbortError') showToast('تعذّر تصدير الملف');
+      }
+      updateLastBackupText();
+      renderAll();
+    });
+
+    document.getElementById('importBtn').addEventListener('click', () => {
+      document.getElementById('importFile').click();
+    });
+
+    document.getElementById('importFile').addEventListener('change', (ev) => {
+      const f = ev.target.files && ev.target.files[0];
+      ev.target.value = '';
+      if (!f) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        let incoming;
+        try {
+          const parsed = JSON.parse(String(reader.result));
+          incoming = parsed && parsed.state ? parsed.state : parsed;
+        } catch (e) { incoming = null; }
+        if (!incoming || typeof incoming.income !== 'number' || !Array.isArray(incoming.family) || !Array.isArray(incoming.home)) {
+          showToast('الملف غير صالح — اختر ملف نسخة احتياطية من هذا التطبيق');
+          return;
+        }
+        document.getElementById('backupModal').classList.add('hidden');
+        askConfirm({
+          title: 'استيراد النسخة؟',
+          body: 'سيتم استبدال كل البيانات الحالية على هذا الجهاز بمحتوى الملف. يُفضَّل تصدير نسخة من الحالية أولاً.',
+          okText: 'نعم، استورد',
+          onOk: () => {
+            try {
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(incoming));
+              state = loadState();
+            } catch (e) {
+              state = { ...getDefaultState(), ...incoming };
+            }
+            editMode = false;
+            openLedgerKey = null;
+            saveState();
+            renderAll();
+            showToast('تم استيراد النسخة ✓');
+          }
+        });
+      };
+      reader.readAsText(f);
+    });
+
+    // Init
+    renderAll();
+  </script>
+</body>
+</html>
