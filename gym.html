@@ -51,12 +51,15 @@ header h1{font-size:clamp(36px,8vw,52px)}header p{margin-top:8px;max-width:60ch}
 .dose{flex:none;font:700 25px/1 "Barlow Condensed","Arial Narrow",sans-serif;white-space:nowrap;text-align:right}
 .dose small{display:block;font:500 14px/1.5 Barlow,sans-serif;color:var(--soft)}
 .ex select{width:100%;background:var(--panel);border:1px solid var(--line);padding:0 10px}
-.log{display:grid;grid-template-columns:1fr 1fr auto auto;gap:8px;align-items:end}
-.log label{font-size:14px;color:var(--soft)}
-.log input{display:block;width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:0 10px;font-size:16px}
-.log button,.plain{border:1px solid var(--ink);background:none;padding:0 14px}
-.log .save{background:var(--ink);color:var(--bg)}
-.next{font-weight:600}.next button{border:0;background:none;text-decoration:underline;color:var(--soft);padding:0 6px;font-weight:400}
+.sets{display:grid;gap:8px}
+.set{display:grid;grid-template-columns:58px 1fr 1fr 62px;gap:8px;align-items:center}
+.set b{font-weight:600;white-space:nowrap}.set.ok b{color:light-dark(#13773d,#5fd08d)}.set.ok b::after{content:" ✓"}
+.set input{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:0 10px;font-size:16px}
+.set input[aria-invalid=true]{border:2px solid var(--hit)}
+.set input::placeholder{color:var(--soft);opacity:.75}
+.set button,.plain{border:1px solid var(--ink);background:none;padding:0 14px}.set button{padding:0}
+.set.top{font-size:14px;color:var(--soft);margin-bottom:-6px}
+.next{font-weight:600}
 #rest{position:fixed;inset:auto 16px 16px;max-width:420px;margin:auto;background:#14181f;color:#fff;border-radius:12px;padding:8px 8px 8px 18px;display:flex;justify-content:space-between;align-items:center;font:700 26px "Barlow Condensed",sans-serif;box-shadow:0 6px 24px #0006}
 #rest[hidden]{display:none}#rest button{border:0;background:#fff;color:#14181f;font:600 16px Barlow,sans-serif;padding:0 16px}
 </style>
@@ -107,7 +110,7 @@ header h1{font-size:clamp(36px,8vw,52px)}header p{margin-top:8px;max-width:60ch}
 <dl>
 <div><dt>Warm up</dt><dd>5 minutes easy cardio, then 2 or 3 lighter sets of the first exercise. Warm-up sets don't count.</dd></div>
 <div><dt>Effort</dt><dd>Stop with 1 to 2 good reps left. On isolation work you can push the last set close to failure.</dd></div>
-<div><dt>Progress</dt><dd>When every set reaches the top of the rep range, add the smallest weight step and build the reps again.</dd></div>
+<div><dt>Progress</dt><dd>When every set reaches the top of the rep range, add the smallest weight step and build the reps again. If you go up in weight each set, the page follows your heaviest set.</dd></div>
 <div><dt>Cardio</dt><dd>About 120 minutes a week, always after weights. Pick treadmill, stairs or swimming each day. Stairs are harder, so 20 minutes replaces 30 of the others. A 30-minute walk on a rest day tops you up to 150.</dd></div>
 <div><dt>Eight-week cycle</dt><dd>Weeks 1 to 7 full, week 8 deload. Then repeat with your new weights.</dd></div>
 <div><dt>Missed a day</dt><dd>Do it next and carry on in order. Don't squeeze two days into one.</dd></div>
@@ -265,23 +268,34 @@ const FULL=['Full','Weeks 1 to 7: full sets, 1 to 2 reps left in the tank.',s=>s
 const VOL=[FULL,FULL,['Deload','Week 8: half the sets, same weights, stop well before it gets hard.',s=>Math.ceil(s/2)]];
 
 const base=()=>GEAR.filter(g=>g[2]).map(g=>g[0]);
-let S={gear:base(),pick:{},vol:1},L={},draft={},day=0,restEnd=0,tick;
+const GAP=6*36e5; // sets typed within 6 hours of each other belong to one workout
+// the first version kept one entry per tap of Log: turn entries from one workout into its sets
+const old=o=>{const n={};for(const id in o){const a=o[id].filter(e=>!e.x).sort((p,q)=>p.t-q.t);n[id]=[];for(const e of a){let w=n[id][n[id].length-1];if(!w||e.t-w.t>GAP)n[id].push(w={t:e.t,sets:[]});w.t=e.t;w.sets.push({kg:e.kg?String(e.kg):'',reps:String(e.reps)})}}return n};
+let S={gear:base(),pick:{},vol:1},L={},day=0,restEnd=0,tick;
 const rd=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))||f}catch{return f}},wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-S={...S,...rd('gp-setup',{})};L=rd('gp-log',{});draft=rd('gp-draft',{});
-const wd=new Date().getDay();day=({6:0,0:1,1:2,2:3,3:3,4:4,5:0})[wd];
+S={...S,...rd('gp-setup',{})};L=rd('gp-sets',null)||old(rd('gp-log',{}));
+const pick=()=>({6:0,0:1,1:2,2:3,3:3,4:4,5:0})[new Date().getDay()];day=pick();
 
 const has=id=>EX[id][1].split(' ').filter(Boolean).every(g=>S.gear.includes(g));
 const opts=s=>s[8].split(' ').filter(has);
 const cur=s=>{const o=opts(s),p=S.pick[s[0]];return o.includes(p)?p:o[0]};
 const sets=s=>VOL[S.vol][2](s[2]);
-const live=id=>(L[id]||[]).filter(e=>!e.x).sort((a,b)=>a.t-b.t);
+const num=v=>{const t=String(v??'').trim().replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632).replace(/[,٫]/,'.');return t===''?null:/^\d+(\.\d*)?$/.test(t)?+t:NaN};
+const now=(id,slot)=>(L[id]||[]).find(w=>(!w.slot||w.slot==slot)&&Date.now()-w.t<GAP);
+const full=w=>w.sets.map(x=>({kg:num(x?.kg)??0,reps:num(x?.reps)})).filter(x=>x.reps>0&&x.kg>=0);
+const past=(id,slot)=>(L[id]||[]).filter(w=>w!=now(id,slot)&&full(w).length).sort((a,b)=>b.t-a.t)[0];
 const say=t=>$('status').textContent=t;
 
 function next(id,s){
-  const a=live(id),e=a[a.length-1];if(!e)return !EX[id][3]?"First time: log your reps and leave the weight empty.":'First time: pick a weight you could lift for '+(s[4]+2)+' reps, and log it.';
-  const w=e.kg?e.kg+' kg':'bodyweight',st=EX[id][3],when=new Date(e.t).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
-  let g=S.vol==2?'deload, stay at '+w:e.reps>=s[4]?(st?'go up to '+(+(e.kg+st).toFixed(1))+' kg':'slow it down or add a set'):e.reps<s[3]?'reduce the weight a little':'stay at '+w+', aim for '+(e.reps+1)+' reps';
-  return `Last (${when}): ${w} × ${e.reps}. Next: ${g}. <button data-undo="${id}">Undo last</button>`;
+  const w=past(id,s[0]),st=EX[id][3];if(!w)return !st?'First time: log your reps and leave the weight empty.':'First time: pick a weight you could lift for '+(s[4]+2)+' reps.';
+  const a=full(w),top=Math.max(...a.map(x=>x.kg)),low=Math.min(...a.filter(x=>x.kg==top).map(x=>x.reps)),k=top?top+' kg':'bodyweight',when=new Date(w.t).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+  const g=S.vol==2?'deload, stay at '+k:low>=s[4]?(st?'go up to '+(+(top+st).toFixed(1))+' kg':'slow it down'):low<s[3]?'use a little less than '+k:'stay at '+k+', aim for '+(low+1)+' reps';
+  return `Last (${when}): ${a.map(x=>(x.kg?x.kg+' kg':'bodyweight')+' × '+x.reps).join(', ')}. Heaviest set next: ${g}.`;
+}
+function rows(id,s){
+  const w=now(id,s[0])?.sets||[],p=past(id,s[0])?.sets||[],n=Math.max(sets(s),w.length);
+  return '<div class="set top"><span></span><span>Weight, kg</span><span>Reps</span></div>'+Array.from({length:n},(_,i)=>{const v=w[i]||{},q=p[i]||{};
+   return `<div class="set${num(v.reps)>0&&!(num(v.kg)<0)?' ok':''}" data-i="${i}"><b>Set ${i+1}</b><input id="k-${s[0]}-${i}" name="kg" inputmode="decimal" autocomplete="off" aria-label="Set ${i+1} weight in kg" placeholder="${esc(q.kg||'')}" value="${esc(v.kg||'')}"><input id="r-${s[0]}-${i}" name="reps" inputmode="numeric" autocomplete="off" aria-label="Set ${i+1} reps" placeholder="${esc(q.reps||'')}" value="${esc(v.reps||'')}"><button type="button" data-rest="${s[5]}">Rest</button></div>`}).join('');
 }
 function drawBar(){
   $('bar').innerHTML='<i></i>'+D.map((d,i)=>`<button data-day="${i}" aria-pressed="${i==day}" style="background:${d.c};color:${d.t}">${d.n}<small>${d.d.slice(0,3)}</small></button>`).join('')+'<i></i>';
@@ -291,10 +305,10 @@ function drawDay(){
   $('dname').textContent=d.n+' day';$('dinfo').textContent=`${({2:3,5:0})[new Date().getDay()]===day?'Today is a rest day. Next up: ':''}${d.d}. ${d.f}. ${n} sets, about ${min} minutes, then ${c[0]} minutes of cardio.`;
   $('vol').innerHTML=[1,2].map(i=>`<button data-vol="${i}" aria-pressed="${i==(S.vol||1)}">${VOL[i][0]}</button>`).join('');
   $('volnote').textContent=VOL[S.vol][1];
-  $('list').innerHTML=d.s.map(s=>{const id=cur(s),x=EX[id],k=draft[s[0]+id]||{};
+  $('list').innerHTML=d.s.map(s=>{const id=cur(s),x=EX[id];
    return `<article class="ex"><div class="row"><div><h3>${x[0]}</h3><p class="soft">${s[1]}. ${x[2]}</p></div><div class="dose">${sets(s)} × ${s[3]}–${s[4]}<small>rest ${s[5]<120?s[5]+' s':s[5]/60+' min'}</small></div></div>
    <select id="s-${s[0]}" data-slot="${s[0]}" aria-label="Swap ${x[0]}">${opts(s).map(o=>`<option value="${o}"${o==id?' selected':''}>${o==id?'Swap: '+EX[o][0]:EX[o][0]}</option>`).join('')}</select>
-   <form class="log" data-id="${id}" data-slot="${s[0]}"><label>Weight, kg<input id="k-${s[0]}" name="kg" inputmode="decimal" autocomplete="off" value="${esc(k.kg||'')}"></label><label>Lowest reps<input id="r-${s[0]}" name="reps" inputmode="numeric" autocomplete="off" value="${esc(k.reps||'')}"></label><button class="save">Log</button><button type="button" data-rest="${s[5]}">Rest</button></form>
+   <div class="sets" data-id="${id}" data-slot="${s[0]}">${rows(id,s)}</div>
    <p class="next">${next(id,s)}</p></article>`}).join('')+`<article class="ex"><div class="row"><div><h3>${c[1]}</h3><p class="soft">Cardio, after your last set. ${c[2]}</p></div><div class="dose">${c[0]} min</div></div><select id="s-c${day}" data-slot="c${day}" aria-label="Choose cardio">${Object.keys(co).map(o=>`<option value="${o}"${o==ck?' selected':''}>${o==ck?'Swap: ':''}${co[o][1]}, ${co[o][0]} min</option>`).join('')}</select><button class="plain" data-rest="${c[0]*60}">Start cardio timer</button></article>`;
 }
 function drawGear(){$('gear').innerHTML=GEAR.map(g=>`<label><input type="checkbox" id="g-${g[0]}" data-gear="${g[0]}"${S.gear.includes(g[0])?' checked':''}>${g[1]}</label>`).join('')}
@@ -306,13 +320,12 @@ function drawMus(){
 const all=()=>{drawBar();drawDay();drawGear();drawMus()};
 
 const save=(k,v)=>{wr(k,v);say(localStorage.getItem(k)?'Saved on this phone.':'This browser is blocking saving.')};
-const saveSetup=()=>save('gp-setup',S),saveLog=()=>save('gp-log',L);
+const saveSetup=()=>save('gp-setup',S),saveLog=()=>save('gp-sets',L);
 
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.day){day=+d.day;drawBar();drawDay();$('bar').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
   else if(d.vol){S.vol=+d.vol;saveSetup();drawDay();drawMus()}
-  else if(d.undo){const a=live(d.undo),l=a[a.length-1];L[d.undo]=L[d.undo].map(x=>x.t==l.t?{...x,x:1}:x);saveLog();drawDay()}
   else if(d.rest)rest(+d.rest);
   else if(b.id=='all'||b.id=='reset'){S.gear=b.id=='all'?GEAR.map(g=>g[0]):base();saveSetup();drawGear();drawDay()}
   else if(b.id=='rstop'){clearInterval(tick);$('rest').hidden=true}
@@ -321,13 +334,19 @@ document.addEventListener('change',e=>{const d=e.target.dataset;
   if(d.gear){S.gear=e.target.checked?[...S.gear,d.gear]:S.gear.filter(g=>g!=d.gear);saveSetup();drawDay()}
   else if(e.target.tagName=='SELECT'){S.pick={...S.pick,[d.slot]:e.target.value};saveSetup();drawDay()}
 });
-document.addEventListener('input',e=>{const f=e.target.closest('form');if(!f)return;draft[f.dataset.slot+f.dataset.id]={kg:f.kg.value,reps:f.reps.value};wr('gp-draft',draft)});
-document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,num=v=>parseFloat(v.replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632).replace(/[,٫]/,'.'));
-  const kg=f.kg.value.trim()?num(f.kg.value):0,reps=Math.round(num(f.reps.value)),id=f.dataset.id;
-  if(!(kg>=0&&kg<1000)){f.kg.focus();return f.closest('article').querySelector('.next').textContent='Enter the weight as a number.'}
-  if(!(reps>0&&reps<200)){f.reps.focus();return f.closest('article').querySelector('.next').textContent='Add the reps you got on your weakest set.'}
-  L[id]=[...(L[id]||[]),{t:Date.now(),kg,reps}];delete draft[f.dataset.slot+id];wr('gp-draft',draft);saveLog();drawDay();
+document.addEventListener('input',e=>{
+  const row=e.target.closest('.set'),box=row?.closest('.sets');if(!box)return;const {id,slot}=box.dataset,[k,p]=row.querySelectorAll('input');
+  const a=num(k.value),b=num(p.value),bk=a!==null&&!(a<1000),bp=b!==null&&!(b>0&&b<200&&b%1==0);
+  k.setAttribute('aria-invalid',bk);p.setAttribute('aria-invalid',bp);row.classList.toggle('ok',!bk&&!bp&&b>0);
+  let w=now(id,slot);if(!w){w={sets:[]};L[id]=[...(L[id]||[]),w].slice(-60)}
+  w.t=Date.now();w.slot=slot;while(w.sets.length<=row.dataset.i)w.sets.push({kg:'',reps:''});
+  w.sets[row.dataset.i]={kg:bk?'':k.value.trim(),reps:bp?'':p.value.trim()};
+  while(w.sets.length&&!w.sets[w.sets.length-1].kg&&!w.sets[w.sets.length-1].reps)w.sets.pop();
+  if(!w.sets.length)L[id]=L[id].filter(x=>x!=w);
+  saveLog();
 });
+// reopened after a long break: show the right day and empty boxes
+let seen=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-seen>GAP){day=pick();all()}seen=Date.now()});
 function rest(s){clearInterval(tick);restEnd=Date.now()+s*1e3;$('rest').hidden=false;const go=()=>{const r=Math.ceil((restEnd-Date.now())/1e3);$('rtime').textContent=r>0?`${s>=600?'Cardio':'Rest'} ${Math.floor(r/60)}:${String(r%60).padStart(2,'0')}`:s>=600?'Cardio done':'Go: next set';if(r<=0)clearInterval(tick)};go();tick=setInterval(go,250)}
 all();
 }
